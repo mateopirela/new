@@ -1,0 +1,246 @@
+{
+  "date": "2026-11-28",
+  "regions": [
+    {
+      "code": "CO",
+      "name": "Colombia",
+      "insight": null,
+      "trends": [
+        {
+          "rank": 1,
+          "term": "posiciones de torino fc contra lazio",
+          "approx_traffic": "500+",
+          "traffic_value": 500,
+          "category_key": "entertainment",
+          "category_label": "Entretenimiento / farándula",
+          "score": 45,
+          "is_opportunity": false,
+          "geo_breakdown": {
+            "Valle del Cauca": 100,
+            "Antioquia": 89,
+            "Bogotá": 78
+          },
+          "news_titles": [
+            "Torino vs Lazio: Italian Serie A stats & head-to-head",
+            "Lazio do not need Kenneth Taylor for hard-fought 11th Serie A win",
+            "Abate names 25 for Torino vs Lazio; Belghali and Ismajli out"
+          ]
+        },
+        {
+          "rank": 2,
+          "term": "real madrid - alavés",
+          "approx_traffic": "20000+",
+          "traffic_value": 20000,
+          "category_key": "sports_event",
+          "category_label": "Deporte / evento",
+          "score": 40,
+          "is_opportunity": false,
+          "geo_breakdown": {
+            "Chocó": 100,
+            "San Andrés y Providencia": 78,
+            "Bolívar": 65,
+            "La Guajira": 62,
+            "Sucre": 61
+          },
+          "news_titles": [
+            "Real Madrid - Alavés hoy, en directo: LaLiga EA Sports en vivo, última hora en el Bernabéu",
+            "Brahim Díaz, titular: Mourinho sorprende al Alavés con cuatro cambios",
+            "Real Madrid - Alavés en directo | Última hora de LALIGA EA Sports en vivo hoy"
+          ]
+        },
+        {
+          "rank": 3,
+          "term": "palmeiras - estudiantes",
+          "approx_traffic": "10000+",
+          "traffic_value": 10000,
+          "category_key": "seasonal",
+          "category_label": "Estacional y eventos",
+          "score": 80,
+          "is_opportunity": true,
+          "geo_breakdown": {
+            "Sucre": 100,
+            "Córdoba": 73,
+            "Bolívar": 73,
+            "Magdalena": 68,
+            "Quindío": 67
+          },
+          "news_titles": [
+            "¡EN VIVO! Estudiantes vs. Palmeiras juegan la gran final de la Copa Libertadores",
+            "Palmeiras vs. Estudiantes, en vivo: siga el minuto a minuto de la final de Libertadores 2026",
+            "Video | De La Plata al Centenario en buquebús: la fiesta de los hinchas de Estudiantes que sueñan con ganar la Libertadores tras 17 años | El Colombiano"
+          ]
+        },
+        {
+          "rank": 4,
+          "term": "psg - lorient",
+          "approx_traffic": "2000+",
+          "traffic_value": 2000,
+          "category_key": "sports_event",
+          "category_label": "Deporte / evento",
+          "score": 40,
+          "is_opportunity": false,
+          "geo_breakdown": {
+            "Chocó": 100,
+            "Cesar": 65,
+            "Bolívar": 64,
+            "Córdoba": 62,
+            "Magdalena": 54
+          },
+          "news_titles": [
+            "PSG : le groupe convoqué pour la réception de Lorient sans Nuno Mendes",
+            "DIRECT. Suivez la Ligue 1 à partir de 17h15 et tout le foot européen sur Flashscore",
+            "Paris Saint-Germain - FC Lorient : à quelle heure et sur quelle chaîne TV voir le match de Ligue 1 McDonald's"
+          ]
+        },
+        {
+          "rank": 5,
+          "term": "macará - ldu quito",
+          "approx_traffic": "200+",
+          "traffic_value": 200,
+          "category_key": "sports_event",
+          "category_label": "Deporte / evento",
+          "score": 40,
+          "is_opportunity": false,
+          "geo_breakdown": {
+            "Bogotá": 100
+          },
+          "news_titles": [
+            "Cuándo juega Macará vs. Liga de Quito por Liga Ecuabet: equipo, fecha, hora y TV en vivo",
+            "Macará - LDU Quito | Pronóstico y cuotas 28.11.2026",
+            "EN VIVO| Liga de Quito ya le gana a Macará en un partido clave por el último cupo de Copa Libertadores 2027"
+          ]
+        },
+        {
+          "rank": 6,
+          "term": "inter - genoa",
+          "approx_traffic": "1000+",
+          "traffic_value": 1000,
+          "category_key": "entertainment",
+          "category_label": "Entretenimiento / farándula",
+          "score": 45,
+          "is_opportunity": false,
+          "geo_breakdown": {
+            "Arauca": 100,
+            "La Guajira": 43,
+            "Bolívar": 32,
+            "Sucre": 30,
+            "Cesar": 27
+          },
+          "news_titles": [
+            "Le formazioni ufficiali di Inter-Genoa",
+            "Serie A: Inter-Genoa DIRETTA e FOTO",
+            "Inter Genoa in tv e streaming: dove vedere la partita"
+          ]
+        },
+        {
+          "rank": 7,
+          "term": "charlotte fc - chicago fire",
+          "approx_traffic": "100+",
+          "traffic_value": 100,
+          "category_key": "sports_event",
+          "category_label": "Deporte / evento",
+          "score": 40,
+          "is_opportunity": false,
+          "geo_breakdown": {
+            "Meta": 100,
+            "Huila": 90,
+            "Bolívar": 66,
+            "Tolima": 60,
+            "Santander": 58
+          },
+          "news_titles": [
+            "Charlotte FC vs Chicago Fire: Lineups, Prediction, Odds & Bet Builder Tip",
+            "Abada lauds Charlotte’s attacking strength in MLS playoffs",
+            "Starting XI: Charlotte FC vs. Chicago Fire FC | November 28, 2026"
+          ]
+        },
+        {
+          "rank": 8,
+          "term": "atletico madrid vs",
+          "approx_traffic": "100+",
+          "traffic_value": 100,
+          "category_key": "sports_event",
+          "category_label": "Deporte / evento",
+          "score": 40,
+          "is_opportunity": false,
+          "geo_breakdown": {
+            "Arauca": 100,
+            "Córdoba": 85,
+            "Bolívar": 83,
+            "Magdalena": 80,
+            "Sucre": 77
+          },
+          "news_titles": [
+            "How will Atlético Madrid line up against Elche in La Liga?",
+            "Licensable picture: Soccer 2026: Spanish LaLiga: Elche CF - Atletico De Madrid",
+            "Kang-In Lee scores again"
+          ]
+        },
+        {
+          "rank": 9,
+          "term": "salsa al parque 2026",
+          "approx_traffic": "200+",
+          "traffic_value": 200,
+          "category_key": "other",
+          "category_label": "Otros",
+          "score": 30,
+          "is_opportunity": false,
+          "geo_breakdown": {},
+          "news_titles": [
+            "¡Llegó Salsa al Parque 2026! Aquí la programación del primer día del Festival este sábado 28 de noviembre",
+            "Alfredo de la Fe, La 33, Roberto Blades y la Orquesta Aragón: algunos de los invitados de Salsa al Parque 2026",
+            "La despedida de La Pestilencia, teatro, Vino al Parque y más planes para este fin de semana"
+          ]
+        },
+        {
+          "rank": 10,
+          "term": "jennifer pedraza",
+          "approx_traffic": "500+",
+          "traffic_value": 500,
+          "category_key": "other",
+          "category_label": "Otros",
+          "score": 30,
+          "is_opportunity": false,
+          "geo_breakdown": {},
+          "news_titles": [
+            "Pedraza denuncia que el Dapre contrató a cofundadora de la fundación de la primera dama",
+            "Jennifer Pedraza denunció que una de las mejores amigas de la primera dama, Ana Lucia Pineda, recibió millonario contrato en Presidencia, pese a un conflicto de intereses",
+            "Colombia: luz, sonrisas y... contratos"
+          ]
+        }
+      ],
+      "opportunities": [
+        {
+          "term": "palmeiras - estudiantes",
+          "category_key": "seasonal",
+          "category_label": "Estacional y eventos",
+          "score": 80,
+          "approx_traffic": "10000+",
+          "rationale": "Categoría 'Estacional y eventos' con buena traducción a producto físico y demanda visible (tráfico ~10000+).",
+          "product_ideas": [
+            "Decoración temática de temporada",
+            "Disfraces y accesorios",
+            "Sets de regalo",
+            "Luces y adornos LED",
+            "Empaques y detalles personalizados"
+          ],
+          "related_queries": [
+            "estudiantes vs palmeiras",
+            "estudiantes vs",
+            "palmeiras vs",
+            "estudiantes de la plata",
+            "libertadores",
+            "palmeiras vs. estudiantes"
+          ],
+          "geo_breakdown": {
+            "Sucre": 100,
+            "Córdoba": 73,
+            "Bolívar": 73,
+            "Magdalena": 68,
+            "Quindío": 67
+          }
+        }
+      ]
+    }
+  ]
+}

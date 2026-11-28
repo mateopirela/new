@@ -1,4 +1,4 @@
-# 📊 Informe de tendencias y dropshipping — 2026-11-27
+# 📊 Informe de tendencias y dropshipping — 2026-11-28
 
 **Regiones:** Colombia  ·  **Fuente:** Google Trends (Trending Now)
 
@@ -10,35 +10,35 @@
 
 | # | Búsqueda | Tráfico aprox. | Categoría | Potencial DS |
 |---|----------|----------------|-----------|:------------:|
-| 1 | luis carlos sarmiento gutierrez | 100+ | Noticias / actualidad | 🔴 10 |
-| 2 | bologna vs | 100+ | Entretenimiento / farándula | 🔴 45 |
-| 3 | steelers - broncos | 200+ | Estacional y eventos | 🟢 80 |
-| 4 | masterchef celebrity | 100+ | Entretenimiento / farándula | 🔴 40 |
-| 5 | bologna | 200+ | Entretenimiento / farándula | 🔴 45 |
-| 6 | stade brestois - paris fc | 200+ | Deporte / evento | 🔴 40 |
-| 7 | francia - venezuela | 1000+ | Deporte / evento | 🔴 40 |
-| 8 | robo | 1000+ | Otros | 🔴 30 |
-| 9 | paris fc | 500+ | Deporte / evento | 🔴 40 |
-| 10 | nottingham forest - chelsea | 10000+ | Gaming | 🟢 77 |
+| 1 | posiciones de torino fc contra lazio | 500+ | Entretenimiento / farándula | 🔴 45 |
+| 2 | real madrid - alavés | 20000+ | Deporte / evento | 🔴 40 |
+| 3 | palmeiras - estudiantes | 10000+ | Estacional y eventos | 🟢 80 |
+| 4 | psg - lorient | 2000+ | Deporte / evento | 🔴 40 |
+| 5 | macará - ldu quito | 200+ | Deporte / evento | 🔴 40 |
+| 6 | inter - genoa | 1000+ | Entretenimiento / farándula | 🔴 45 |
+| 7 | charlotte fc - chicago fire | 100+ | Deporte / evento | 🔴 40 |
+| 8 | atletico madrid vs | 100+ | Deporte / evento | 🔴 40 |
+| 9 | salsa al parque 2026 | 200+ | Otros | 🔴 30 |
+| 10 | jennifer pedraza | 500+ | Otros | 🔴 30 |
 
 ### 🗺️ Distribución geográfica interna
 
 Dónde se busca más cada término (interés relativo 0–100 por región):
 
-- **luis carlos sarmiento gutierrez** → Meta (100), Bogotá (36), Valle del Cauca (15), Antioquia (11)
-- **bologna vs** → Bolívar (100), Magdalena (48), Atlántico (46), Santander (44), Antioquia (33)
-- **steelers - broncos** → Bogotá (100), Antioquia (84), Cundinamarca (72), Valle del Cauca (57)
-- **masterchef celebrity** → Cundinamarca (100), Santander (97), Bogotá (93), Quindío (91), Cauca (86)
-- **bologna** → Córdoba (100), Bolívar (75), Atlántico (66), Norte de Santander (55), Santander (50)
-- **stade brestois - paris fc** → Cauca (100), Tolima (57), Atlántico (29), Valle del Cauca (20), Cundinamarca (20)
-- **francia - venezuela** → Córdoba (100), Cauca (92), Magdalena (79), Cesar (73), Santander (71)
-- **robo** → Bolívar (100), Amazonas (79), Bogotá (70), Tolima (63), Santander (62)
+- **posiciones de torino fc contra lazio** → Valle del Cauca (100), Antioquia (89), Bogotá (78)
+- **real madrid - alavés** → Chocó (100), San Andrés y Providencia (78), Bolívar (65), La Guajira (62), Sucre (61)
+- **palmeiras - estudiantes** → Sucre (100), Córdoba (73), Bolívar (73), Magdalena (68), Quindío (67)
+- **psg - lorient** → Chocó (100), Cesar (65), Bolívar (64), Córdoba (62), Magdalena (54)
+- **macará - ldu quito** → Bogotá (100)
+- **inter - genoa** → Arauca (100), La Guajira (43), Bolívar (32), Sucre (30), Cesar (27)
+- **charlotte fc - chicago fire** → Meta (100), Huila (90), Bolívar (66), Tolima (60), Santander (58)
+- **atletico madrid vs** → Arauca (100), Córdoba (85), Bolívar (83), Magdalena (80), Sucre (77)
 
 ### 🛒 Oportunidades de dropshipping
 
-#### 🟢 steelers - broncos  ·  _Estacional y eventos_  ·  potencial 80/100
+#### 🟢 palmeiras - estudiantes  ·  _Estacional y eventos_  ·  potencial 80/100
 
-Categoría 'Estacional y eventos' con buena traducción a producto físico y demanda visible (tráfico ~200+).
+Categoría 'Estacional y eventos' con buena traducción a producto físico y demanda visible (tráfico ~10000+).
 
 **Productos sugeridos:**
 - Decoración temática de temporada
@@ -47,18 +47,7 @@ Categoría 'Estacional y eventos' con buena traducción a producto físico y dem
 - Luces y adornos LED
 - Empaques y detalles personalizados
 
-_Búsquedas relacionadas:_ steelers vs broncos
-
-#### 🟢 nottingham forest - chelsea  ·  _Gaming_  ·  potencial 77/100
-
-Categoría 'Gaming' con buena traducción a producto físico y demanda visible (tráfico ~10000+).
-
-**Productos sugeridos:**
-- Periféricos gamer (mouse/teclado)
-- Sillas y soportes para setup
-- Luces RGB
-- Controles y accesorios de consola
-- Merchandising de juegos populares
+_Búsquedas relacionadas:_ estudiantes vs palmeiras, estudiantes vs, palmeiras vs, estudiantes de la plata, libertadores
 
 ---
 

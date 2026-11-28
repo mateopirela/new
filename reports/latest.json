@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-11-28",
   "regions": [
     {
       "code": "CO",
@@ -8,219 +8,215 @@
       "trends": [
         {
           "rank": 1,
-          "term": "luis carlos sarmiento gutierrez",
-          "approx_traffic": "100+",
-          "traffic_value": 100,
-          "category_key": "news",
-          "category_label": "Noticias / actualidad",
-          "score": 10,
-          "is_opportunity": false,
-          "geo_breakdown": {
-            "Meta": 100,
-            "Bogotá": 36,
-            "Valle del Cauca": 15,
-            "Antioquia": 11
-          },
-          "news_titles": [
-            "Después de ocho años, María Lorena Gutiérrez renuncia a Grupo Aval",
-            "Hernando Osorio asume como presidente encargado de AV Villas tras la llegada de Gerardo Hernández a la cabeza del Grupo Aval",
-            "Estos son los numerosos relevos en la alta gerencia de Grupo Aval en lo corrido del año"
-          ]
-        },
-        {
-          "rank": 2,
-          "term": "bologna vs",
-          "approx_traffic": "100+",
-          "traffic_value": 100,
+          "term": "posiciones de torino fc contra lazio",
+          "approx_traffic": "500+",
+          "traffic_value": 500,
           "category_key": "entertainment",
           "category_label": "Entretenimiento / farándula",
           "score": 45,
           "is_opportunity": false,
           "geo_breakdown": {
-            "Bolívar": 100,
-            "Magdalena": 48,
-            "Atlántico": 46,
-            "Santander": 44,
-            "Antioquia": 33
+            "Valle del Cauca": 100,
+            "Antioquia": 89,
+            "Bogotá": 78
           },
           "news_titles": [
-            "Venezia vs Bologna: Italian Serie A stats & head-to-head",
-            "Licensable picture: SOCCER - Serie A - Venezia FC vs. Bologna FC",
-            "Nicola backs Adams as Venezia host Bologna in Serie A"
+            "Torino vs Lazio: Italian Serie A stats & head-to-head",
+            "Lazio do not need Kenneth Taylor for hard-fought 11th Serie A win",
+            "Abate names 25 for Torino vs Lazio; Belghali and Ismajli out"
+          ]
+        },
+        {
+          "rank": 2,
+          "term": "real madrid - alavés",
+          "approx_traffic": "20000+",
+          "traffic_value": 20000,
+          "category_key": "sports_event",
+          "category_label": "Deporte / evento",
+          "score": 40,
+          "is_opportunity": false,
+          "geo_breakdown": {
+            "Chocó": 100,
+            "San Andrés y Providencia": 78,
+            "Bolívar": 65,
+            "La Guajira": 62,
+            "Sucre": 61
+          },
+          "news_titles": [
+            "Real Madrid - Alavés hoy, en directo: LaLiga EA Sports en vivo, última hora en el Bernabéu",
+            "Brahim Díaz, titular: Mourinho sorprende al Alavés con cuatro cambios",
+            "Real Madrid - Alavés en directo | Última hora de LALIGA EA Sports en vivo hoy"
           ]
         },
         {
           "rank": 3,
-          "term": "steelers - broncos",
-          "approx_traffic": "200+",
-          "traffic_value": 200,
+          "term": "palmeiras - estudiantes",
+          "approx_traffic": "10000+",
+          "traffic_value": 10000,
           "category_key": "seasonal",
           "category_label": "Estacional y eventos",
           "score": 80,
           "is_opportunity": true,
           "geo_breakdown": {
-            "Bogotá": 100,
-            "Antioquia": 84,
-            "Cundinamarca": 72,
-            "Valle del Cauca": 57
+            "Sucre": 100,
+            "Córdoba": 73,
+            "Bolívar": 73,
+            "Magdalena": 68,
+            "Quindío": 67
           },
           "news_titles": [
-            "Most Popular Bets for Broncos vs. Steelers on Black Friday - Coleman Top Pick to Score",
-            "Licensable picture: NFL: Denver Broncos at Pittsburgh Steelers",
-            "Dabble Promo Code YAHOOBONUS: Claim Up to $200 in Bonuses on Friday's Broncos/Steelers Matchup, Plus College Football, NBA, NHL and College Basketball Action"
+            "¡EN VIVO! Estudiantes vs. Palmeiras juegan la gran final de la Copa Libertadores",
+            "Palmeiras vs. Estudiantes, en vivo: siga el minuto a minuto de la final de Libertadores 2026",
+            "Video | De La Plata al Centenario en buquebús: la fiesta de los hinchas de Estudiantes que sueñan con ganar la Libertadores tras 17 años | El Colombiano"
           ]
         },
         {
           "rank": 4,
-          "term": "masterchef celebrity",
-          "approx_traffic": "100+",
-          "traffic_value": 100,
-          "category_key": "entertainment",
-          "category_label": "Entretenimiento / farándula",
+          "term": "psg - lorient",
+          "approx_traffic": "2000+",
+          "traffic_value": 2000,
+          "category_key": "sports_event",
+          "category_label": "Deporte / evento",
           "score": 40,
           "is_opportunity": false,
           "geo_breakdown": {
-            "Cundinamarca": 100,
-            "Santander": 97,
-            "Bogotá": 93,
-            "Quindío": 91,
-            "Cauca": 86
+            "Chocó": 100,
+            "Cesar": 65,
+            "Bolívar": 64,
+            "Córdoba": 62,
+            "Magdalena": 54
           },
           "news_titles": [
-            "Sebastián Vega fue eliminado de nuevo en ‘MasterChef Celebrity’ y abrió el paso al top 8 en la competencia: así reaccionó el actor",
-            "Se definió el top 8 de MasterChef Celebrity Colombia 2026 tras una tensa noche de eliminación",
-            "«Hoy no gané la pelea, pero sigo en la lucha»: Sebastián Vega se despidió de MasterChef"
+            "PSG : le groupe convoqué pour la réception de Lorient sans Nuno Mendes",
+            "DIRECT. Suivez la Ligue 1 à partir de 17h15 et tout le foot européen sur Flashscore",
+            "Paris Saint-Germain - FC Lorient : à quelle heure et sur quelle chaîne TV voir le match de Ligue 1 McDonald's"
           ]
         },
         {
           "rank": 5,
-          "term": "bologna",
+          "term": "macará - ldu quito",
           "approx_traffic": "200+",
           "traffic_value": 200,
+          "category_key": "sports_event",
+          "category_label": "Deporte / evento",
+          "score": 40,
+          "is_opportunity": false,
+          "geo_breakdown": {
+            "Bogotá": 100
+          },
+          "news_titles": [
+            "Cuándo juega Macará vs. Liga de Quito por Liga Ecuabet: equipo, fecha, hora y TV en vivo",
+            "Macará - LDU Quito | Pronóstico y cuotas 28.11.2026",
+            "EN VIVO| Liga de Quito ya le gana a Macará en un partido clave por el último cupo de Copa Libertadores 2027"
+          ]
+        },
+        {
+          "rank": 6,
+          "term": "inter - genoa",
+          "approx_traffic": "1000+",
+          "traffic_value": 1000,
           "category_key": "entertainment",
           "category_label": "Entretenimiento / farándula",
           "score": 45,
           "is_opportunity": false,
           "geo_breakdown": {
-            "Córdoba": 100,
-            "Bolívar": 75,
-            "Atlántico": 66,
-            "Norte de Santander": 55,
-            "Santander": 50
+            "Arauca": 100,
+            "La Guajira": 43,
+            "Bolívar": 32,
+            "Sucre": 30,
+            "Cesar": 27
           },
           "news_titles": [
-            "Venezia vs Bologna: l’anteprima – Il Venezia può rallentare le partenze veloci del Bologna?",
-            "Al Penzo la sfida della maturità contro Nicola, che un anno fa aprì l’emergenza Dall’Ara",
-            "Calcio Serie A: Venezia-Bologna. Segui la diretta testuale"
-          ]
-        },
-        {
-          "rank": 6,
-          "term": "stade brestois - paris fc",
-          "approx_traffic": "200+",
-          "traffic_value": 200,
-          "category_key": "sports_event",
-          "category_label": "Deporte / evento",
-          "score": 40,
-          "is_opportunity": false,
-          "geo_breakdown": {
-            "Cauca": 100,
-            "Tolima": 57,
-            "Atlántico": 29,
-            "Valle del Cauca": 20,
-            "Cundinamarca": 20
-          },
-          "news_titles": [
-            "Brest - Paris FC : direct vidéo, streaming, chaîne TV... à quelle heure et comment regarder le match",
-            "DIRECT - Ligue 1 : quatre à la suite ? Vivez le match Stade Brestois - Paris FC en direct avec Ici Breizh Izel",
-            "Stade Brestois. 45 minutes, leadership, défaite contre Toulouse : on a assisté à la reprise de Brendan Chardonnet avec les Espoirs"
+            "Le formazioni ufficiali di Inter-Genoa",
+            "Serie A: Inter-Genoa DIRETTA e FOTO",
+            "Inter Genoa in tv e streaming: dove vedere la partita"
           ]
         },
         {
           "rank": 7,
-          "term": "francia - venezuela",
-          "approx_traffic": "1000+",
-          "traffic_value": 1000,
+          "term": "charlotte fc - chicago fire",
+          "approx_traffic": "100+",
+          "traffic_value": 100,
           "category_key": "sports_event",
           "category_label": "Deporte / evento",
           "score": 40,
           "is_opportunity": false,
           "geo_breakdown": {
-            "Córdoba": 100,
-            "Cauca": 92,
-            "Magdalena": 79,
-            "Cesar": 73,
-            "Santander": 71
+            "Meta": 100,
+            "Huila": 90,
+            "Bolívar": 66,
+            "Tolima": 60,
+            "Santander": 58
           },
           "news_titles": [
-            "Amistoso internacional: Francia 0 vs 1 Venezuela | Las criollas toman ventaja",
-            "Vinotinto femenina inicia una gira de partidos amistosos ante Francia",
-            "Vinotinto Femenina mide fuerzas ante la potencia francesa"
+            "Charlotte FC vs Chicago Fire: Lineups, Prediction, Odds & Bet Builder Tip",
+            "Abada lauds Charlotte’s attacking strength in MLS playoffs",
+            "Starting XI: Charlotte FC vs. Chicago Fire FC | November 28, 2026"
           ]
         },
         {
           "rank": 8,
-          "term": "robo",
-          "approx_traffic": "1000+",
-          "traffic_value": 1000,
-          "category_key": "other",
-          "category_label": "Otros",
-          "score": 30,
-          "is_opportunity": false,
-          "geo_breakdown": {
-            "Bolívar": 100,
-            "Amazonas": 79,
-            "Bogotá": 70,
-            "Tolima": 63,
-            "Santander": 62
-          },
-          "news_titles": [
-            "Disparos durante presunto intento de hurto generaron pánico en zona universitaria de Barrios Unidos",
-            "Disparos y robo frente a universidad en Bogotá: delincuentes rodearon un carro y se llevaron un maletín",
-            "Delincuentes dispararon contra un conductor para robarle un maletín"
-          ]
-        },
-        {
-          "rank": 9,
-          "term": "paris fc",
-          "approx_traffic": "500+",
-          "traffic_value": 500,
+          "term": "atletico madrid vs",
+          "approx_traffic": "100+",
+          "traffic_value": 100,
           "category_key": "sports_event",
           "category_label": "Deporte / evento",
           "score": 40,
           "is_opportunity": false,
+          "geo_breakdown": {
+            "Arauca": 100,
+            "Córdoba": 85,
+            "Bolívar": 83,
+            "Magdalena": 80,
+            "Sucre": 77
+          },
+          "news_titles": [
+            "How will Atlético Madrid line up against Elche in La Liga?",
+            "Licensable picture: Soccer 2026: Spanish LaLiga: Elche CF - Atletico De Madrid",
+            "Kang-In Lee scores again"
+          ]
+        },
+        {
+          "rank": 9,
+          "term": "salsa al parque 2026",
+          "approx_traffic": "200+",
+          "traffic_value": 200,
+          "category_key": "other",
+          "category_label": "Otros",
+          "score": 30,
+          "is_opportunity": false,
           "geo_breakdown": {},
           "news_titles": [
-            "Brest Vs Paris Fc: Paris FC could go top by winning by more than three goals",
-            "Ligue 1 fixtures: weekend schedule and kick-off times (27-29 November 2026)",
-            "Ligue 1 Matchweek 12 Odds In Canada: PSG, Lille, Lyon Picks"
+            "¡Llegó Salsa al Parque 2026! Aquí la programación del primer día del Festival este sábado 28 de noviembre",
+            "Alfredo de la Fe, La 33, Roberto Blades y la Orquesta Aragón: algunos de los invitados de Salsa al Parque 2026",
+            "La despedida de La Pestilencia, teatro, Vino al Parque y más planes para este fin de semana"
           ]
         },
         {
           "rank": 10,
-          "term": "nottingham forest - chelsea",
-          "approx_traffic": "10000+",
-          "traffic_value": 10000,
-          "category_key": "gaming",
-          "category_label": "Gaming",
-          "score": 77,
-          "is_opportunity": true,
+          "term": "jennifer pedraza",
+          "approx_traffic": "500+",
+          "traffic_value": 500,
+          "category_key": "other",
+          "category_label": "Otros",
+          "score": 30,
+          "is_opportunity": false,
           "geo_breakdown": {},
           "news_titles": [
-            "Nottingham Forest vs Chelsea LIVE: Premier League score, lineups, commentary & updates",
-            "How to watch Nottingham vs Chelsea match in the USA: Live stream and TV for 2026-27 Premier League",
-            "How to watch Nottingham Forest vs Chelsea live: Stream, TV, team news, prediction"
+            "Pedraza denuncia que el Dapre contrató a cofundadora de la fundación de la primera dama",
+            "Jennifer Pedraza denunció que una de las mejores amigas de la primera dama, Ana Lucia Pineda, recibió millonario contrato en Presidencia, pese a un conflicto de intereses",
+            "Colombia: luz, sonrisas y... contratos"
           ]
         }
       ],
       "opportunities": [
         {
-          "term": "steelers - broncos",
+          "term": "palmeiras - estudiantes",
           "category_key": "seasonal",
           "category_label": "Estacional y eventos",
           "score": 80,
-          "approx_traffic": "200+",
-          "rationale": "Categoría 'Estacional y eventos' con buena traducción a producto físico y demanda visible (tráfico ~200+).",
+          "approx_traffic": "10000+",
+          "rationale": "Categoría 'Estacional y eventos' con buena traducción a producto físico y demanda visible (tráfico ~10000+).",
           "product_ideas": [
             "Decoración temática de temporada",
             "Disfraces y accesorios",
@@ -229,31 +225,20 @@
             "Empaques y detalles personalizados"
           ],
           "related_queries": [
-            "steelers vs broncos"
+            "estudiantes vs palmeiras",
+            "estudiantes vs",
+            "palmeiras vs",
+            "estudiantes de la plata",
+            "libertadores",
+            "palmeiras vs. estudiantes"
           ],
           "geo_breakdown": {
-            "Bogotá": 100,
-            "Antioquia": 84,
-            "Cundinamarca": 72,
-            "Valle del Cauca": 57
+            "Sucre": 100,
+            "Córdoba": 73,
+            "Bolívar": 73,
+            "Magdalena": 68,
+            "Quindío": 67
           }
-        },
-        {
-          "term": "nottingham forest - chelsea",
-          "category_key": "gaming",
-          "category_label": "Gaming",
-          "score": 77,
-          "approx_traffic": "10000+",
-          "rationale": "Categoría 'Gaming' con buena traducción a producto físico y demanda visible (tráfico ~10000+).",
-          "product_ideas": [
-            "Periféricos gamer (mouse/teclado)",
-            "Sillas y soportes para setup",
-            "Luces RGB",
-            "Controles y accesorios de consola",
-            "Merchandising de juegos populares"
-          ],
-          "related_queries": [],
-          "geo_breakdown": {}
         }
       ]
     }
