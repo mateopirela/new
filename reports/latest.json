@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "regions": [
     {
       "code": "CO",
@@ -8,177 +8,199 @@
       "trends": [
         {
           "rank": 1,
-          "term": "posiciones de torino fc contra lazio",
+          "term": "posiciones de celta de vigo contra villarreal club de fútbol",
           "approx_traffic": "500+",
           "traffic_value": 500,
-          "category_key": "entertainment",
-          "category_label": "Entretenimiento / farándula",
-          "score": 45,
+          "category_key": "sports_event",
+          "category_label": "Deporte / evento",
+          "score": 40,
           "is_opportunity": false,
           "geo_breakdown": {
-            "Valle del Cauca": 100,
-            "Antioquia": 89,
-            "Bogotá": 78
+            "Cundinamarca": 100,
+            "Valle del Cauca": 92,
+            "Santander": 87,
+            "Antioquia": 74,
+            "Bogotá": 65
           },
           "news_titles": [
-            "Torino vs Lazio: Italian Serie A stats & head-to-head",
-            "Lazio do not need Kenneth Taylor for hard-fought 11th Serie A win",
-            "Abate names 25 for Torino vs Lazio; Belghali and Ismajli out"
+            "Celta Vigo vs. Villarreal - Game Highlights",
+            "Celta Vigo vs Villarreal: Spanish La Liga stats & head-to-head",
+            "Canada's Tajon Buchanan red hot as Villarreal look to carry momentum into LaLiga tilt with Celta Vigo"
           ]
         },
         {
           "rank": 2,
-          "term": "real madrid - alavés",
-          "approx_traffic": "20000+",
-          "traffic_value": 20000,
+          "term": "real sociedad",
+          "approx_traffic": "100+",
+          "traffic_value": 100,
           "category_key": "sports_event",
           "category_label": "Deporte / evento",
           "score": 40,
           "is_opportunity": false,
           "geo_breakdown": {
             "Chocó": 100,
-            "San Andrés y Providencia": 78,
-            "Bolívar": 65,
-            "La Guajira": 62,
-            "Sucre": 61
+            "La Guajira": 78,
+            "Sucre": 73,
+            "Bolívar": 68,
+            "Córdoba": 65
           },
           "news_titles": [
-            "Real Madrid - Alavés hoy, en directo: LaLiga EA Sports en vivo, última hora en el Bernabéu",
-            "Brahim Díaz, titular: Mourinho sorprende al Alavés con cuatro cambios",
-            "Real Madrid - Alavés en directo | Última hora de LALIGA EA Sports en vivo hoy"
+            "Preview: Real Sociedad vs Sevilla - prediction, team news, lineups",
+            "Real Sociedad Vs Sevilla: Alberto de la Bella praises Sevilla’s turnaround",
+            "Dani Díaz and Kita join Real Sociedad squad vs Sevilla"
           ]
         },
         {
           "rank": 3,
-          "term": "palmeiras - estudiantes",
-          "approx_traffic": "10000+",
-          "traffic_value": 10000,
-          "category_key": "seasonal",
-          "category_label": "Estacional y eventos",
-          "score": 80,
-          "is_opportunity": true,
+          "term": "el pais",
+          "approx_traffic": "100+",
+          "traffic_value": 100,
+          "category_key": "other",
+          "category_label": "Otros",
+          "score": 30,
+          "is_opportunity": false,
           "geo_breakdown": {
-            "Sucre": 100,
-            "Córdoba": 73,
-            "Bolívar": 73,
-            "Magdalena": 68,
-            "Quindío": 67
+            "Valle del Cauca": 100,
+            "Cauca": 41,
+            "Quindío": 35,
+            "Putumayo": 31,
+            "Bogotá": 31
           },
           "news_titles": [
-            "¡EN VIVO! Estudiantes vs. Palmeiras juegan la gran final de la Copa Libertadores",
-            "Palmeiras vs. Estudiantes, en vivo: siga el minuto a minuto de la final de Libertadores 2026",
-            "Video | De La Plata al Centenario en buquebús: la fiesta de los hinchas de Estudiantes que sueñan con ganar la Libertadores tras 17 años | El Colombiano"
+            "Lo que está en juego",
+            "¡Vamos a votar!, por Jorge Dezcallar",
+            "Previa electoral: España reflexiona ante el posible hundimiento progre"
           ]
         },
         {
           "rank": 4,
-          "term": "psg - lorient",
-          "approx_traffic": "2000+",
-          "traffic_value": 2000,
+          "term": "lyon - mónaco",
+          "approx_traffic": "500+",
+          "traffic_value": 500,
           "category_key": "sports_event",
           "category_label": "Deporte / evento",
           "score": 40,
           "is_opportunity": false,
           "geo_breakdown": {
-            "Chocó": 100,
-            "Cesar": 65,
-            "Bolívar": 64,
-            "Córdoba": 62,
-            "Magdalena": 54
+            "Magdalena": 100,
+            "Tolima": 90,
+            "Norte de Santander": 90,
+            "Atlántico": 48,
+            "Bogotá": 27
           },
           "news_titles": [
-            "PSG : le groupe convoqué pour la réception de Lorient sans Nuno Mendes",
-            "DIRECT. Suivez la Ligue 1 à partir de 17h15 et tout le foot européen sur Flashscore",
-            "Paris Saint-Germain - FC Lorient : à quelle heure et sur quelle chaîne TV voir le match de Ligue 1 McDonald's"
+            "Vicens fait une déclaration forte concernant son avenir à l'OL",
+            "Paris Brunner menacé de trois mois d'absence après une blessure",
+            "Histoire, jet lag, jeunesse… Les stats à connaître avant la 12e journée à Lyon"
           ]
         },
         {
           "rank": 5,
-          "term": "macará - ldu quito",
-          "approx_traffic": "200+",
-          "traffic_value": 200,
+          "term": "real sociedad - sevilla",
+          "approx_traffic": "1000+",
+          "traffic_value": 1000,
           "category_key": "sports_event",
           "category_label": "Deporte / evento",
           "score": 40,
           "is_opportunity": false,
           "geo_breakdown": {
-            "Bogotá": 100
+            "La Guajira": 100,
+            "Córdoba": 93,
+            "Cesar": 76,
+            "Magdalena": 65,
+            "Bolívar": 63
           },
           "news_titles": [
-            "Cuándo juega Macará vs. Liga de Quito por Liga Ecuabet: equipo, fecha, hora y TV en vivo",
-            "Macará - LDU Quito | Pronóstico y cuotas 28.11.2026",
-            "EN VIVO| Liga de Quito ya le gana a Macará en un partido clave por el último cupo de Copa Libertadores 2027"
+            "Real Sociedad - Sevilla, hoy en directo: última hora de LaLiga EA Sports en vivo",
+            "Real Sociedad vs Sevilla: Pronósticos de Apuestas, Cuotas y Alineaciones 29/11/2026",
+            "Guridi regresa a sus orígenes para afianzarse en el Sevilla"
           ]
         },
         {
           "rank": 6,
-          "term": "inter - genoa",
-          "approx_traffic": "1000+",
-          "traffic_value": 1000,
+          "term": "como - juventus",
+          "approx_traffic": "5000+",
+          "traffic_value": 5000,
+          "category_key": "sports_event",
+          "category_label": "Deporte / evento",
+          "score": 40,
+          "is_opportunity": false,
+          "geo_breakdown": {
+            "Arauca": 100,
+            "Magdalena": 81,
+            "Cesar": 74,
+            "Bolívar": 73,
+            "Córdoba": 71
+          },
+          "news_titles": [
+            "Como vs Juventus: Pronósticos de Apuestas, Cuotas y Alineaciones 29/11/2026",
+            "Pronósticos Como vs Juventus: El invicto local pesa en las cuotas",
+            "Como 1907 vs. Juventus juegan hoy: todo lo que tenés que saber del partido"
+          ]
+        },
+        {
+          "rank": 7,
+          "term": "como fc",
+          "approx_traffic": "2000+",
+          "traffic_value": 2000,
           "category_key": "entertainment",
           "category_label": "Entretenimiento / farándula",
           "score": 45,
           "is_opportunity": false,
           "geo_breakdown": {
-            "Arauca": 100,
-            "La Guajira": 43,
-            "Bolívar": 32,
-            "Sucre": 30,
-            "Cesar": 27
+            "Sucre": 100,
+            "Atlántico": 99,
+            "Bolívar": 95,
+            "Córdoba": 94,
+            "Norte de Santander": 80
           },
           "news_titles": [
-            "Le formazioni ufficiali di Inter-Genoa",
-            "Serie A: Inter-Genoa DIRETTA e FOTO",
-            "Inter Genoa in tv e streaming: dove vedere la partita"
-          ]
-        },
-        {
-          "rank": 7,
-          "term": "charlotte fc - chicago fire",
-          "approx_traffic": "100+",
-          "traffic_value": 100,
-          "category_key": "sports_event",
-          "category_label": "Deporte / evento",
-          "score": 40,
-          "is_opportunity": false,
-          "geo_breakdown": {
-            "Meta": 100,
-            "Huila": 90,
-            "Bolívar": 66,
-            "Tolima": 60,
-            "Santander": 58
-          },
-          "news_titles": [
-            "Charlotte FC vs Chicago Fire: Lineups, Prediction, Odds & Bet Builder Tip",
-            "Abada lauds Charlotte’s attacking strength in MLS playoffs",
-            "Starting XI: Charlotte FC vs. Chicago Fire FC | November 28, 2026"
+            "Como vs Juventus: Italian Serie A stats & head-to-head",
+            "Zambrotta: \"Juventus, it's a shame to see Vlahovic on 11 goals. He plays at ease at Besiktas\"",
+            "Fabregas finds Turin far more welcoming than Milan"
           ]
         },
         {
           "rank": 8,
-          "term": "atletico madrid vs",
-          "approx_traffic": "100+",
-          "traffic_value": 100,
-          "category_key": "sports_event",
-          "category_label": "Deporte / evento",
-          "score": 40,
+          "term": "posiciones de arsenal contra manchester city",
+          "approx_traffic": "5000+",
+          "traffic_value": 5000,
+          "category_key": "news",
+          "category_label": "Noticias / actualidad",
+          "score": 15,
           "is_opportunity": false,
           "geo_breakdown": {
-            "Arauca": 100,
-            "Córdoba": 85,
-            "Bolívar": 83,
-            "Magdalena": 80,
-            "Sucre": 77
+            "Guainía": 100,
+            "Chocó": 23,
+            "La Guajira": 17,
+            "Bolívar": 17,
+            "Córdoba": 17
           },
           "news_titles": [
-            "How will Atlético Madrid line up against Elche in La Liga?",
-            "Licensable picture: Soccer 2026: Spanish LaLiga: Elche CF - Atletico De Madrid",
-            "Kang-In Lee scores again"
+            "Enzo Fernández pisó el área y convirtió un nuevo gol para Manchester City vs. Arsenal",
+            "Arsenal y Manchester City empataron en un partidazo: así quedó la tabla de la Premier League",
+            "Tabla de posiciones de la Premier League tras la lluvia de goles en el Arsenal vs. Manchester City"
           ]
         },
         {
           "rank": 9,
-          "term": "salsa al parque 2026",
+          "term": "quien gano las elecciones en españa",
+          "approx_traffic": "200+",
+          "traffic_value": 200,
+          "category_key": "news",
+          "category_label": "Noticias / actualidad",
+          "score": 10,
+          "is_opportunity": false,
+          "geo_breakdown": {},
+          "news_titles": [
+            "Inician las elecciones generales en España: más de 38 millones de ciudadanos elegirán a los nuevos integrantes del Congreso y el Senado",
+            "Los conservadores del PP podrían gobernar con la ultraderecha en España, según sondeo",
+            "Así avanza la jornada electoral en España: más de 38 millones de ciudadanos están convocados a votar"
+          ]
+        },
+        {
+          "rank": 10,
+          "term": "chontico dia hoy",
           "approx_traffic": "200+",
           "traffic_value": 200,
           "category_key": "other",
@@ -187,60 +209,13 @@
           "is_opportunity": false,
           "geo_breakdown": {},
           "news_titles": [
-            "¡Llegó Salsa al Parque 2026! Aquí la programación del primer día del Festival este sábado 28 de noviembre",
-            "Alfredo de la Fe, La 33, Roberto Blades y la Orquesta Aragón: algunos de los invitados de Salsa al Parque 2026",
-            "La despedida de La Pestilencia, teatro, Vino al Parque y más planes para este fin de semana"
-          ]
-        },
-        {
-          "rank": 10,
-          "term": "jennifer pedraza",
-          "approx_traffic": "500+",
-          "traffic_value": 500,
-          "category_key": "other",
-          "category_label": "Otros",
-          "score": 30,
-          "is_opportunity": false,
-          "geo_breakdown": {},
-          "news_titles": [
-            "Pedraza denuncia que el Dapre contrató a cofundadora de la fundación de la primera dama",
-            "Jennifer Pedraza denunció que una de las mejores amigas de la primera dama, Ana Lucia Pineda, recibió millonario contrato en Presidencia, pese a un conflicto de intereses",
-            "Colombia: luz, sonrisas y... contratos"
+            "Estos son los números ganadores del Chontico Día y Noche del domingo 29 de noviembre",
+            "Chontico Día: resultado del último sorteo hoy domingo 29 de noviembre de 2026",
+            "Súper Chontico Millonario de hoy: resultado último sorteo del jueves 26 de noviembre de 2026"
           ]
         }
       ],
-      "opportunities": [
-        {
-          "term": "palmeiras - estudiantes",
-          "category_key": "seasonal",
-          "category_label": "Estacional y eventos",
-          "score": 80,
-          "approx_traffic": "10000+",
-          "rationale": "Categoría 'Estacional y eventos' con buena traducción a producto físico y demanda visible (tráfico ~10000+).",
-          "product_ideas": [
-            "Decoración temática de temporada",
-            "Disfraces y accesorios",
-            "Sets de regalo",
-            "Luces y adornos LED",
-            "Empaques y detalles personalizados"
-          ],
-          "related_queries": [
-            "estudiantes vs palmeiras",
-            "estudiantes vs",
-            "palmeiras vs",
-            "estudiantes de la plata",
-            "libertadores",
-            "palmeiras vs. estudiantes"
-          ],
-          "geo_breakdown": {
-            "Sucre": 100,
-            "Córdoba": 73,
-            "Bolívar": 73,
-            "Magdalena": 68,
-            "Quindío": 67
-          }
-        }
-      ]
+      "opportunities": []
     }
   ]
 }

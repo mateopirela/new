@@ -1,4 +1,4 @@
-# 📊 Informe de tendencias y dropshipping — 2026-11-28
+# 📊 Informe de tendencias y dropshipping — 2026-11-29
 
 **Regiones:** Colombia  ·  **Fuente:** Google Trends (Trending Now)
 
@@ -10,44 +10,33 @@
 
 | # | Búsqueda | Tráfico aprox. | Categoría | Potencial DS |
 |---|----------|----------------|-----------|:------------:|
-| 1 | posiciones de torino fc contra lazio | 500+ | Entretenimiento / farándula | 🔴 45 |
-| 2 | real madrid - alavés | 20000+ | Deporte / evento | 🔴 40 |
-| 3 | palmeiras - estudiantes | 10000+ | Estacional y eventos | 🟢 80 |
-| 4 | psg - lorient | 2000+ | Deporte / evento | 🔴 40 |
-| 5 | macará - ldu quito | 200+ | Deporte / evento | 🔴 40 |
-| 6 | inter - genoa | 1000+ | Entretenimiento / farándula | 🔴 45 |
-| 7 | charlotte fc - chicago fire | 100+ | Deporte / evento | 🔴 40 |
-| 8 | atletico madrid vs | 100+ | Deporte / evento | 🔴 40 |
-| 9 | salsa al parque 2026 | 200+ | Otros | 🔴 30 |
-| 10 | jennifer pedraza | 500+ | Otros | 🔴 30 |
+| 1 | posiciones de celta de vigo contra villarreal club de fútbol | 500+ | Deporte / evento | 🔴 40 |
+| 2 | real sociedad | 100+ | Deporte / evento | 🔴 40 |
+| 3 | el pais | 100+ | Otros | 🔴 30 |
+| 4 | lyon - mónaco | 500+ | Deporte / evento | 🔴 40 |
+| 5 | real sociedad - sevilla | 1000+ | Deporte / evento | 🔴 40 |
+| 6 | como - juventus | 5000+ | Deporte / evento | 🔴 40 |
+| 7 | como fc | 2000+ | Entretenimiento / farándula | 🔴 45 |
+| 8 | posiciones de arsenal contra manchester city | 5000+ | Noticias / actualidad | 🔴 15 |
+| 9 | quien gano las elecciones en españa | 200+ | Noticias / actualidad | 🔴 10 |
+| 10 | chontico dia hoy | 200+ | Otros | 🔴 30 |
 
 ### 🗺️ Distribución geográfica interna
 
 Dónde se busca más cada término (interés relativo 0–100 por región):
 
-- **posiciones de torino fc contra lazio** → Valle del Cauca (100), Antioquia (89), Bogotá (78)
-- **real madrid - alavés** → Chocó (100), San Andrés y Providencia (78), Bolívar (65), La Guajira (62), Sucre (61)
-- **palmeiras - estudiantes** → Sucre (100), Córdoba (73), Bolívar (73), Magdalena (68), Quindío (67)
-- **psg - lorient** → Chocó (100), Cesar (65), Bolívar (64), Córdoba (62), Magdalena (54)
-- **macará - ldu quito** → Bogotá (100)
-- **inter - genoa** → Arauca (100), La Guajira (43), Bolívar (32), Sucre (30), Cesar (27)
-- **charlotte fc - chicago fire** → Meta (100), Huila (90), Bolívar (66), Tolima (60), Santander (58)
-- **atletico madrid vs** → Arauca (100), Córdoba (85), Bolívar (83), Magdalena (80), Sucre (77)
+- **posiciones de celta de vigo contra villarreal club de fútbol** → Cundinamarca (100), Valle del Cauca (92), Santander (87), Antioquia (74), Bogotá (65)
+- **real sociedad** → Chocó (100), La Guajira (78), Sucre (73), Bolívar (68), Córdoba (65)
+- **el pais** → Valle del Cauca (100), Cauca (41), Quindío (35), Putumayo (31), Bogotá (31)
+- **lyon - mónaco** → Magdalena (100), Tolima (90), Norte de Santander (90), Atlántico (48), Bogotá (27)
+- **real sociedad - sevilla** → La Guajira (100), Córdoba (93), Cesar (76), Magdalena (65), Bolívar (63)
+- **como - juventus** → Arauca (100), Magdalena (81), Cesar (74), Bolívar (73), Córdoba (71)
+- **como fc** → Sucre (100), Atlántico (99), Bolívar (95), Córdoba (94), Norte de Santander (80)
+- **posiciones de arsenal contra manchester city** → Guainía (100), Chocó (23), La Guajira (17), Bolívar (17), Córdoba (17)
 
 ### 🛒 Oportunidades de dropshipping
 
-#### 🟢 palmeiras - estudiantes  ·  _Estacional y eventos_  ·  potencial 80/100
-
-Categoría 'Estacional y eventos' con buena traducción a producto físico y demanda visible (tráfico ~10000+).
-
-**Productos sugeridos:**
-- Decoración temática de temporada
-- Disfraces y accesorios
-- Sets de regalo
-- Luces y adornos LED
-- Empaques y detalles personalizados
-
-_Búsquedas relacionadas:_ estudiantes vs palmeiras, estudiantes vs, palmeiras vs, estudiantes de la plata, libertadores
+_Hoy las tendencias son mayormente noticias/eventos con baja intención de compra directa. Poco encaje para producto físico._
 
 ---
 
