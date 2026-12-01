@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-12-01",
   "regions": [
     {
       "code": "CO",
@@ -8,29 +8,7 @@
       "trends": [
         {
           "rank": 1,
-          "term": "posiciones de celta de vigo contra villarreal club de fútbol",
-          "approx_traffic": "500+",
-          "traffic_value": 500,
-          "category_key": "sports_event",
-          "category_label": "Deporte / evento",
-          "score": 40,
-          "is_opportunity": false,
-          "geo_breakdown": {
-            "Cundinamarca": 100,
-            "Valle del Cauca": 92,
-            "Santander": 87,
-            "Antioquia": 74,
-            "Bogotá": 65
-          },
-          "news_titles": [
-            "Celta Vigo vs. Villarreal - Game Highlights",
-            "Celta Vigo vs Villarreal: Spanish La Liga stats & head-to-head",
-            "Canada's Tajon Buchanan red hot as Villarreal look to carry momentum into LaLiga tilt with Celta Vigo"
-          ]
-        },
-        {
-          "rank": 2,
-          "term": "real sociedad",
+          "term": "nets - thunder",
           "approx_traffic": "100+",
           "traffic_value": 100,
           "category_key": "sports_event",
@@ -38,21 +16,59 @@
           "score": 40,
           "is_opportunity": false,
           "geo_breakdown": {
-            "Chocó": 100,
-            "La Guajira": 78,
-            "Sucre": 73,
-            "Bolívar": 68,
-            "Córdoba": 65
+            "Antioquia": 100,
+            "Bogotá": 46
           },
           "news_titles": [
-            "Preview: Real Sociedad vs Sevilla - prediction, team news, lineups",
-            "Real Sociedad Vs Sevilla: Alberto de la Bella praises Sevilla’s turnaround",
-            "Dani Díaz and Kita join Real Sociedad squad vs Sevilla"
+            "Licensable picture: NBA: Oklahoma City Thunder at Brooklyn Nets",
+            "Injury Report: OKC Thunder Still Down Aday Mara vs. Nets",
+            "Nets look to keep winning streak going Monday against SGA, Thunder"
+          ]
+        },
+        {
+          "rank": 2,
+          "term": "daniela toloza",
+          "approx_traffic": "100+",
+          "traffic_value": 100,
+          "category_key": "other",
+          "category_label": "Otros",
+          "score": 30,
+          "is_opportunity": false,
+          "geo_breakdown": {
+            "Bogotá": 100,
+            "Antioquia": 79
+          },
+          "news_titles": [
+            "Ex Miss Universe Colombia reveló el difícil momento que vivió tras entregar la corona: “Yo no era feliz”",
+            "Ex Miss Universe Colombia reveló las consecuencias que sufrió su salud por la preparación para el reinado: ‘Mi cuerpo se descontroló por completo’",
+            "Daniela Toloza habla de los sacrificios que hizo para ser Miss Universe Colombia 2024"
           ]
         },
         {
           "rank": 3,
-          "term": "el pais",
+          "term": "kevin viveros",
+          "approx_traffic": "100+",
+          "traffic_value": 100,
+          "category_key": "sports_event",
+          "category_label": "Deporte / evento",
+          "score": 35,
+          "is_opportunity": false,
+          "geo_breakdown": {
+            "Antioquia": 100,
+            "Córdoba": 65,
+            "Bolívar": 62,
+            "Valle del Cauca": 62,
+            "Cesar": 55
+          },
+          "news_titles": [
+            "La millonaria cifra que recibiría Nacional por la transferencia de Viveros a Rusia",
+            "Atlético Nacional cierra histórico negocio: joya de Selección Colombia firma en Europa por una millonada",
+            "Kevin Viveros está muy cerca de protagonizar un millonario traspaso a Europa"
+          ]
+        },
+        {
+          "rank": 4,
+          "term": "alborada cali",
           "approx_traffic": "100+",
           "traffic_value": 100,
           "category_key": "other",
@@ -61,146 +77,99 @@
           "is_opportunity": false,
           "geo_breakdown": {
             "Valle del Cauca": 100,
-            "Cauca": 41,
-            "Quindío": 35,
-            "Putumayo": 31,
-            "Bogotá": 31
+            "Antioquia": 1
           },
           "news_titles": [
-            "Lo que está en juego",
-            "¡Vamos a votar!, por Jorge Dezcallar",
-            "Previa electoral: España reflexiona ante el posible hundimiento progre"
-          ]
-        },
-        {
-          "rank": 4,
-          "term": "lyon - mónaco",
-          "approx_traffic": "500+",
-          "traffic_value": 500,
-          "category_key": "sports_event",
-          "category_label": "Deporte / evento",
-          "score": 40,
-          "is_opportunity": false,
-          "geo_breakdown": {
-            "Magdalena": 100,
-            "Tolima": 90,
-            "Norte de Santander": 90,
-            "Atlántico": 48,
-            "Bogotá": 27
-          },
-          "news_titles": [
-            "Vicens fait une déclaration forte concernant son avenir à l'OL",
-            "Paris Brunner menacé de trois mois d'absence après une blessure",
-            "Histoire, jet lag, jeunesse… Les stats à connaître avant la 12e journée à Lyon"
+            "¿Tiene mascotas? Así puede proteger a perros, gatos y fauna silvestre para que la pólvora de la alborada en Cali no sea una tragedia",
+            "Colombia pide no usar pólvora en Alborada navideña: solo en Medellín vigilarán 27 miradores",
+            "Cirujanos plásticos piden extremar cuidados en diciembre para evitar quemaduras con pólvora"
           ]
         },
         {
           "rank": 5,
-          "term": "real sociedad - sevilla",
-          "approx_traffic": "1000+",
-          "traffic_value": 1000,
-          "category_key": "sports_event",
-          "category_label": "Deporte / evento",
-          "score": 40,
-          "is_opportunity": false,
-          "geo_breakdown": {
-            "La Guajira": 100,
-            "Córdoba": 93,
-            "Cesar": 76,
-            "Magdalena": 65,
-            "Bolívar": 63
-          },
-          "news_titles": [
-            "Real Sociedad - Sevilla, hoy en directo: última hora de LaLiga EA Sports en vivo",
-            "Real Sociedad vs Sevilla: Pronósticos de Apuestas, Cuotas y Alineaciones 29/11/2026",
-            "Guridi regresa a sus orígenes para afianzarse en el Sevilla"
-          ]
-        },
-        {
-          "rank": 6,
-          "term": "como - juventus",
+          "term": "salario mínimo",
           "approx_traffic": "5000+",
           "traffic_value": 5000,
-          "category_key": "sports_event",
-          "category_label": "Deporte / evento",
-          "score": 40,
-          "is_opportunity": false,
-          "geo_breakdown": {
-            "Arauca": 100,
-            "Magdalena": 81,
-            "Cesar": 74,
-            "Bolívar": 73,
-            "Córdoba": 71
-          },
-          "news_titles": [
-            "Como vs Juventus: Pronósticos de Apuestas, Cuotas y Alineaciones 29/11/2026",
-            "Pronósticos Como vs Juventus: El invicto local pesa en las cuotas",
-            "Como 1907 vs. Juventus juegan hoy: todo lo que tenés que saber del partido"
-          ]
-        },
-        {
-          "rank": 7,
-          "term": "como fc",
-          "approx_traffic": "2000+",
-          "traffic_value": 2000,
-          "category_key": "entertainment",
-          "category_label": "Entretenimiento / farándula",
-          "score": 45,
-          "is_opportunity": false,
-          "geo_breakdown": {
-            "Sucre": 100,
-            "Atlántico": 99,
-            "Bolívar": 95,
-            "Córdoba": 94,
-            "Norte de Santander": 80
-          },
-          "news_titles": [
-            "Como vs Juventus: Italian Serie A stats & head-to-head",
-            "Zambrotta: \"Juventus, it's a shame to see Vlahovic on 11 goals. He plays at ease at Besiktas\"",
-            "Fabregas finds Turin far more welcoming than Milan"
-          ]
-        },
-        {
-          "rank": 8,
-          "term": "posiciones de arsenal contra manchester city",
-          "approx_traffic": "5000+",
-          "traffic_value": 5000,
-          "category_key": "news",
-          "category_label": "Noticias / actualidad",
-          "score": 15,
-          "is_opportunity": false,
-          "geo_breakdown": {
-            "Guainía": 100,
-            "Chocó": 23,
-            "La Guajira": 17,
-            "Bolívar": 17,
-            "Córdoba": 17
-          },
-          "news_titles": [
-            "Enzo Fernández pisó el área y convirtió un nuevo gol para Manchester City vs. Arsenal",
-            "Arsenal y Manchester City empataron en un partidazo: así quedó la tabla de la Premier League",
-            "Tabla de posiciones de la Premier League tras la lluvia de goles en el Arsenal vs. Manchester City"
-          ]
-        },
-        {
-          "rank": 9,
-          "term": "quien gano las elecciones en españa",
-          "approx_traffic": "200+",
-          "traffic_value": 200,
           "category_key": "news",
           "category_label": "Noticias / actualidad",
           "score": 10,
           "is_opportunity": false,
           "geo_breakdown": {},
           "news_titles": [
-            "Inician las elecciones generales en España: más de 38 millones de ciudadanos elegirán a los nuevos integrantes del Congreso y el Senado",
-            "Los conservadores del PP podrían gobernar con la ultraderecha en España, según sondeo",
-            "Así avanza la jornada electoral en España: más de 38 millones de ciudadanos están convocados a votar"
+            "“La gente que gana el salario mínimo no cayó a la mitad”: Juan Daniel Oviedo cuestiona cifras presentadas por el Dane",
+            "Salario mínimo: estos son los seis reparos de las centrales sindicales al Gobierno",
+            "Exdirectores del Dane cuestionan la más reciente cifra de personas que ganan un mínimo"
           ]
         },
         {
-          "rank": 10,
-          "term": "chontico dia hoy",
+          "rank": 6,
+          "term": "petrobras",
+          "approx_traffic": "200+",
+          "traffic_value": 200,
+          "category_key": "other",
+          "category_label": "Otros",
+          "score": 30,
+          "is_opportunity": false,
+          "geo_breakdown": {
+            "Bogotá": 100,
+            "Tolima": 97,
+            "Cundinamarca": 69,
+            "Santander": 56,
+            "Valle del Cauca": 34
+          },
+          "news_titles": [
+            "Ação da Petrobras (PETR4) chega a cair mais de 2% após rebaixamento do J.P. Morgan",
+            "JPMorgan rebaixa Petrobras para neutra após plano de US$ 122 bilhões",
+            "Petrobras (PETR4) vai para o banco de reservas do JP Morgan e Moody's mostra cartão amarelo; ações caem forte"
+          ]
+        },
+        {
+          "rank": 7,
+          "term": "caracol televisión",
+          "approx_traffic": "200+",
+          "traffic_value": 200,
+          "category_key": "other",
+          "category_label": "Otros",
+          "score": 30,
+          "is_opportunity": false,
+          "geo_breakdown": {
+            "Cundinamarca": 100,
+            "Caldas": 99,
+            "Antioquia": 90,
+            "Córdoba": 85,
+            "Bogotá": 85
+          },
+          "news_titles": [
+            "La Red: La Red celebró sus 15 años con Mary Méndez, Daniela Álvarez y una historia de Nairo Quintana",
+            "La Red celebra 15 años de historias y farándula en Colombia",
+            "La Red, 15 años de historias que le dieron un lugar al periodismo rosa en Colombia"
+          ]
+        },
+        {
+          "rank": 8,
+          "term": "ejército nacional de colombia",
+          "approx_traffic": "200+",
+          "traffic_value": 200,
+          "category_key": "other",
+          "category_label": "Otros",
+          "score": 30,
+          "is_opportunity": false,
+          "geo_breakdown": {
+            "Casanare": 100,
+            "Putumayo": 80,
+            "Arauca": 67,
+            "Meta": 60,
+            "Chocó": 59
+          },
+          "news_titles": [
+            "Frecuencia Joven: el Ejército Nacional fortalece habilidades radiales para prevenir el reclutamiento forzado en Cúcuta",
+            "El Gaula Militar Casanare tiene nuevo comandante",
+            "Ejército Nacional ubica depósito ilegal del ELN en Aguazul, Casanare"
+          ]
+        },
+        {
+          "rank": 9,
+          "term": "barranquilla",
           "approx_traffic": "200+",
           "traffic_value": 200,
           "category_key": "other",
@@ -209,9 +178,25 @@
           "is_opportunity": false,
           "geo_breakdown": {},
           "news_titles": [
-            "Estos son los números ganadores del Chontico Día y Noche del domingo 29 de noviembre",
-            "Chontico Día: resultado del último sorteo hoy domingo 29 de noviembre de 2026",
-            "Súper Chontico Millonario de hoy: resultado último sorteo del jueves 26 de noviembre de 2026"
+            "Identifican a hombre baleado frente a sede de EPS en el norte de Barranquilla",
+            "\"Le dispararon por robarle una cadena\": primera versión sobre ataque armado contra hombre en el norte de Barranquilla",
+            "Balean en la cabeza a un hombre durante atraco en el norte de Barranquilla"
+          ]
+        },
+        {
+          "rank": 10,
+          "term": "luis fernando andrade",
+          "approx_traffic": "100+",
+          "traffic_value": 100,
+          "category_key": "other",
+          "category_label": "Otros",
+          "score": 30,
+          "is_opportunity": false,
+          "geo_breakdown": {},
+          "news_titles": [
+            "Juez absuelve a Luis Fernando Andrade, exdirector de la ANI, por escándalo de Odebrecht asociado a la Ruta del Sol II",
+            "Odebrecht: absuelto Luis Fernando Andrade, exdirector de la ANI",
+            "Absuelven a Luis Fernando Andrade, expresidente de la ANI, por expediente Odebrecht"
           ]
         }
       ],

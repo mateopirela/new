@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-01",
+  "regions": [
+    {
+      "code": "CO",
+      "name": "Colombia",
+      "insight": null,
+      "trends": [
+        {
+          "rank": 1,
+          "term": "nets - thunder",
+          "approx_traffic": "100+",
+          "traffic_value": 100,
+          "category_key": "sports_event",
+          "category_label": "Deporte / evento",
+          "score": 40,
+          "is_opportunity": false,
+          "geo_breakdown": {
+            "Antioquia": 100,
+            "Bogotá": 46
+          },
+          "news_titles": [
+            "Licensable picture: NBA: Oklahoma City Thunder at Brooklyn Nets",
+            "Injury Report: OKC Thunder Still Down Aday Mara vs. Nets",
+            "Nets look to keep winning streak going Monday against SGA, Thunder"
+          ]
+        },
+        {
+          "rank": 2,
+          "term": "daniela toloza",
+          "approx_traffic": "100+",
+          "traffic_value": 100,
+          "category_key": "other",
+          "category_label": "Otros",
+          "score": 30,
+          "is_opportunity": false,
+          "geo_breakdown": {
+            "Bogotá": 100,
+            "Antioquia": 79
+          },
+          "news_titles": [
+            "Ex Miss Universe Colombia reveló el difícil momento que vivió tras entregar la corona: “Yo no era feliz”",
+            "Ex Miss Universe Colombia reveló las consecuencias que sufrió su salud por la preparación para el reinado: ‘Mi cuerpo se descontroló por completo’",
+            "Daniela Toloza habla de los sacrificios que hizo para ser Miss Universe Colombia 2024"
+          ]
+        },
+        {
+          "rank": 3,
+          "term": "kevin viveros",
+          "approx_traffic": "100+",
+          "traffic_value": 100,
+          "category_key": "sports_event",
+          "category_label": "Deporte / evento",
+          "score": 35,
+          "is_opportunity": false,
+          "geo_breakdown": {
+            "Antioquia": 100,
+            "Córdoba": 65,
+            "Bolívar": 62,
+            "Valle del Cauca": 62,
+            "Cesar": 55
+          },
+          "news_titles": [
+            "La millonaria cifra que recibiría Nacional por la transferencia de Viveros a Rusia",
+            "Atlético Nacional cierra histórico negocio: joya de Selección Colombia firma en Europa por una millonada",
+            "Kevin Viveros está muy cerca de protagonizar un millonario traspaso a Europa"
+          ]
+        },
+        {
+          "rank": 4,
+          "term": "alborada cali",
+          "approx_traffic": "100+",
+          "traffic_value": 100,
+          "category_key": "other",
+          "category_label": "Otros",
+          "score": 30,
+          "is_opportunity": false,
+          "geo_breakdown": {
+            "Valle del Cauca": 100,
+            "Antioquia": 1
+          },
+          "news_titles": [
+            "¿Tiene mascotas? Así puede proteger a perros, gatos y fauna silvestre para que la pólvora de la alborada en Cali no sea una tragedia",
+            "Colombia pide no usar pólvora en Alborada navideña: solo en Medellín vigilarán 27 miradores",
+            "Cirujanos plásticos piden extremar cuidados en diciembre para evitar quemaduras con pólvora"
+          ]
+        },
+        {
+          "rank": 5,
+          "term": "salario mínimo",
+          "approx_traffic": "5000+",
+          "traffic_value": 5000,
+          "category_key": "news",
+          "category_label": "Noticias / actualidad",
+          "score": 10,
+          "is_opportunity": false,
+          "geo_breakdown": {},
+          "news_titles": [
+            "“La gente que gana el salario mínimo no cayó a la mitad”: Juan Daniel Oviedo cuestiona cifras presentadas por el Dane",
+            "Salario mínimo: estos son los seis reparos de las centrales sindicales al Gobierno",
+            "Exdirectores del Dane cuestionan la más reciente cifra de personas que ganan un mínimo"
+          ]
+        },
+        {
+          "rank": 6,
+          "term": "petrobras",
+          "approx_traffic": "200+",
+          "traffic_value": 200,
+          "category_key": "other",
+          "category_label": "Otros",
+          "score": 30,
+          "is_opportunity": false,
+          "geo_breakdown": {
+            "Bogotá": 100,
+            "Tolima": 97,
+            "Cundinamarca": 69,
+            "Santander": 56,
+            "Valle del Cauca": 34
+          },
+          "news_titles": [
+            "Ação da Petrobras (PETR4) chega a cair mais de 2% após rebaixamento do J.P. Morgan",
+            "JPMorgan rebaixa Petrobras para neutra após plano de US$ 122 bilhões",
+            "Petrobras (PETR4) vai para o banco de reservas do JP Morgan e Moody's mostra cartão amarelo; ações caem forte"
+          ]
+        },
+        {
+          "rank": 7,
+          "term": "caracol televisión",
+          "approx_traffic": "200+",
+          "traffic_value": 200,
+          "category_key": "other",
+          "category_label": "Otros",
+          "score": 30,
+          "is_opportunity": false,
+          "geo_breakdown": {
+            "Cundinamarca": 100,
+            "Caldas": 99,
+            "Antioquia": 90,
+            "Córdoba": 85,
+            "Bogotá": 85
+          },
+          "news_titles": [
+            "La Red: La Red celebró sus 15 años con Mary Méndez, Daniela Álvarez y una historia de Nairo Quintana",
+            "La Red celebra 15 años de historias y farándula en Colombia",
+            "La Red, 15 años de historias que le dieron un lugar al periodismo rosa en Colombia"
+          ]
+        },
+        {
+          "rank": 8,
+          "term": "ejército nacional de colombia",
+          "approx_traffic": "200+",
+          "traffic_value": 200,
+          "category_key": "other",
+          "category_label": "Otros",
+          "score": 30,
+          "is_opportunity": false,
+          "geo_breakdown": {
+            "Casanare": 100,
+            "Putumayo": 80,
+            "Arauca": 67,
+            "Meta": 60,
+            "Chocó": 59
+          },
+          "news_titles": [
+            "Frecuencia Joven: el Ejército Nacional fortalece habilidades radiales para prevenir el reclutamiento forzado en Cúcuta",
+            "El Gaula Militar Casanare tiene nuevo comandante",
+            "Ejército Nacional ubica depósito ilegal del ELN en Aguazul, Casanare"
+          ]
+        },
+        {
+          "rank": 9,
+          "term": "barranquilla",
+          "approx_traffic": "200+",
+          "traffic_value": 200,
+          "category_key": "other",
+          "category_label": "Otros",
+          "score": 30,
+          "is_opportunity": false,
+          "geo_breakdown": {},
+          "news_titles": [
+            "Identifican a hombre baleado frente a sede de EPS en el norte de Barranquilla",
+            "\"Le dispararon por robarle una cadena\": primera versión sobre ataque armado contra hombre en el norte de Barranquilla",
+            "Balean en la cabeza a un hombre durante atraco en el norte de Barranquilla"
+          ]
+        },
+        {
+          "rank": 10,
+          "term": "luis fernando andrade",
+          "approx_traffic": "100+",
+          "traffic_value": 100,
+          "category_key": "other",
+          "category_label": "Otros",
+          "score": 30,
+          "is_opportunity": false,
+          "geo_breakdown": {},
+          "news_titles": [
+            "Juez absuelve a Luis Fernando Andrade, exdirector de la ANI, por escándalo de Odebrecht asociado a la Ruta del Sol II",
+            "Odebrecht: absuelto Luis Fernando Andrade, exdirector de la ANI",
+            "Absuelven a Luis Fernando Andrade, expresidente de la ANI, por expediente Odebrecht"
+          ]
+        }
+      ],
+      "opportunities": []
+    }
+  ]
+}
