@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-02",
+  "regions": [
+    {
+      "code": "CO",
+      "name": "Colombia",
+      "insight": null,
+      "trends": [
+        {
+          "rank": 1,
+          "term": "wrapped spotify",
+          "approx_traffic": "100+",
+          "traffic_value": 100,
+          "category_key": "other",
+          "category_label": "Otros",
+          "score": 30,
+          "is_opportunity": false,
+          "geo_breakdown": {},
+          "news_titles": [
+            "When Is Spotify Wrapped 2026 Coming Out? Here’s The Likely Release Date",
+            "Spotify Wrapped 2026 Release: When Is It Coming Out? Spotify Says It ‘Drops Soon’",
+            "Spotify Wrapped 2026 Odds and Predictions: Top Artists, Songs, Release Date"
+          ]
+        },
+        {
+          "rank": 2,
+          "term": "trail blazers - timberwolves",
+          "approx_traffic": "200+",
+          "traffic_value": 200,
+          "category_key": "sports_event",
+          "category_label": "Deporte / evento",
+          "score": 40,
+          "is_opportunity": false,
+          "geo_breakdown": {},
+          "news_titles": [
+            "Timberwolves vs Trail Blazers: Predictions, Player Props & Best Bets",
+            "Jonathan Kuminga Leads The Pack With 20 Points & 7 Assists vs The Portland Trailblazers | 12.01.26",
+            "Wolves 'brought out the handcuffs' vs. Portland"
+          ]
+        },
+        {
+          "rank": 3,
+          "term": "revista semana",
+          "approx_traffic": "500+",
+          "traffic_value": 500,
+          "category_key": "news",
+          "category_label": "Noticias / actualidad",
+          "score": 10,
+          "is_opportunity": false,
+          "geo_breakdown": {},
+          "news_titles": [
+            "Abelardo De La Espriella lideró agenda en Casa de Nariño y su gesto en un pasillo no pasó desapercibido",
+            "De la Espriella acerca a comunidades cristianas: citó a pastores a reunión en Casa de Nariño",
+            "El presidente De la Espriella se reúne con líderes cristianos en la Casa de Nariño para dialogar sobre libertad religiosa en Colombia"
+          ]
+        },
+        {
+          "rank": 4,
+          "term": "sinuano noche",
+          "approx_traffic": "2000+",
+          "traffic_value": 2000,
+          "category_key": "other",
+          "category_label": "Otros",
+          "score": 30,
+          "is_opportunity": false,
+          "geo_breakdown": {},
+          "news_titles": [
+            "Resultados Sinuano Noche, último sorteo domingo 29 de noviembre de 2026: números ganadores",
+            "Descubra los números ganadores de El Sinuano Día y Noche de este martes, 1 de diciembre",
+            "Sinuano Día, resultado del último sorteo de este martes 1 de diciembre de 2026: número ganador"
+          ]
+        },
+        {
+          "rank": 5,
+          "term": "américa de cali vs millonarios f.c. standings",
+          "approx_traffic": "500+",
+          "traffic_value": 500,
+          "category_key": "gaming",
+          "category_label": "Gaming",
+          "score": 77,
+          "is_opportunity": true,
+          "geo_breakdown": {},
+          "news_titles": [
+            "América de Cali vs Millonarios Prediction, Betting Tips & Odds | 01 Dec 2026",
+            "Millonarios and America Reach Halftime Scoreless After Contreras Red Card",
+            "Watch America de Cali vs Millonarios live today: Who is broadcasting the match on TV and via live stream?"
+          ]
+        },
+        {
+          "rank": 6,
+          "term": "partidos hoy",
+          "approx_traffic": "500+",
+          "traffic_value": 500,
+          "category_key": "sports_event",
+          "category_label": "Deporte / evento",
+          "score": 35,
+          "is_opportunity": false,
+          "geo_breakdown": {},
+          "news_titles": [
+            "Partidos de hoy miércoles 2 de diciembre: Mexicanos en el exterior y Semifinales del Apertura 2026",
+            "Agenda de TV y streaming del miércoles: la final de Copa Argentina Boca - Platense y Barcelona - Atlético",
+            "Agenda deportiva de este miércoles: final de la Copa Argentina, Barcelona, Real Madrid y Premier League, horarios y TV"
+          ]
+        },
+        {
+          "rank": 7,
+          "term": "rockets - raptors",
+          "approx_traffic": "100+",
+          "traffic_value": 100,
+          "category_key": "other",
+          "category_label": "Otros",
+          "score": 30,
+          "is_opportunity": false,
+          "geo_breakdown": {},
+          "news_titles": [
+            "Rockets 119-114 Raptors (2 Dec, 2026) Game Recap",
+            "Houston's fifth straight win, Chicago in the series",
+            "Fifth Straight Win for Houston – Capela Watches From the Sidelines"
+          ]
+        },
+        {
+          "rank": 8,
+          "term": "warriors - jazz",
+          "approx_traffic": "1000+",
+          "traffic_value": 1000,
+          "category_key": "other",
+          "category_label": "Otros",
+          "score": 30,
+          "is_opportunity": false,
+          "geo_breakdown": {},
+          "news_titles": [
+            "Jazz 114-110 Warriors (Dec 1, 2026) Game Recap",
+            "Ace Bailey drops 26 points Tuesday",
+            "Where Utah Jazz’s stunning comeback against Warriors ranks in franchise history"
+          ]
+        },
+        {
+          "rank": 9,
+          "term": "bryan rovira",
+          "approx_traffic": "200+",
+          "traffic_value": 200,
+          "category_key": "other",
+          "category_label": "Otros",
+          "score": 30,
+          "is_opportunity": false,
+          "geo_breakdown": {},
+          "news_titles": [
+            "Antonio Char confirma la llegada de los primeros refuerzos de Junior",
+            "Confirmado el trueque entre Junior y Tolima: 3 jugadores cambian de equipo para 2027",
+            "Bryan Rovira definiría su futuro y firmaría hasta 2029 con un club del FPC"
+          ]
+        },
+        {
+          "rank": 10,
+          "term": "contraloría general de la república",
+          "approx_traffic": "500+",
+          "traffic_value": 500,
+          "category_key": "sports_event",
+          "category_label": "Deporte / evento",
+          "score": 35,
+          "is_opportunity": false,
+          "geo_breakdown": {},
+          "news_titles": [
+            "Arauca tiene nueva contralora provincial: Lenis Magalis Garrido Parales asume la vigilancia de los recursos públicos",
+            "Excongresista liberal, Olga González, llega a la Contraloría como delegada del sector agropecuario",
+            "Olga Beatriz González, del Partido Liberal, aliada de Gustavo Petro e Iván Cepeda, llegará a la Contraloría"
+          ]
+        }
+      ],
+      "opportunities": [
+        {
+          "term": "américa de cali vs millonarios f.c. standings",
+          "category_key": "gaming",
+          "category_label": "Gaming",
+          "score": 77,
+          "approx_traffic": "500+",
+          "rationale": "Categoría 'Gaming' con buena traducción a producto físico y demanda visible (tráfico ~500+).",
+          "product_ideas": [
+            "Periféricos gamer (mouse/teclado)",
+            "Sillas y soportes para setup",
+            "Luces RGB",
+            "Controles y accesorios de consola",
+            "Merchandising de juegos populares"
+          ],
+          "related_queries": [],
+          "geo_breakdown": {}
+        }
+      ]
+    }
+  ]
+}
