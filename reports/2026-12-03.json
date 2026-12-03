@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-03",
+  "regions": [
+    {
+      "code": "CO",
+      "name": "Colombia",
+      "insight": null,
+      "trends": [
+        {
+          "rank": 1,
+          "term": "antecedentes judiciales",
+          "approx_traffic": "200+",
+          "traffic_value": 200,
+          "category_key": "news",
+          "category_label": "Noticias / actualidad",
+          "score": 10,
+          "is_opportunity": false,
+          "geo_breakdown": {},
+          "news_titles": [
+            "Gobierno nacional expulsa a 64 ciudadanos venezolanos que acumulaban más de 800 medidas correctivas",
+            "Presidente Abelardo De La Espriella anunció expulsión de 64 extranjeros que estaban en Soacha, Cundinamarca: 'No cedemos ni un centímetro de Colombia'",
+            "153 expulsiones y 40 capturas en operativos migratorios en Santander"
+          ]
+        },
+        {
+          "rank": 2,
+          "term": "transporte público",
+          "approx_traffic": "2000+",
+          "traffic_value": 2000,
+          "category_key": "other",
+          "category_label": "Otros",
+          "score": 35,
+          "is_opportunity": false,
+          "geo_breakdown": {},
+          "news_titles": [
+            "Se bajaron del bus: transporte público de Medellín perdió 9 millones de pasajeros al mes | El Colombiano",
+            "¿Y la gente dónde se está montando? Los buses del Valle de Aburrá registran nueve millones de viajes menos al mes",
+            "Nueve millones de pasajeros se han dejado de movilizar en bus en el Valle de Aburrá"
+          ]
+        },
+        {
+          "rank": 3,
+          "term": "resultados baloto y revancha",
+          "approx_traffic": "100+",
+          "traffic_value": 100,
+          "category_key": "other",
+          "category_label": "Otros",
+          "score": 30,
+          "is_opportunity": false,
+          "geo_breakdown": {},
+          "news_titles": [
+            "Baloto y Baloto Revancha: conozca aquí los resultados del último sorteo del miércoles 2 de diciembre de 2026",
+            "Primer sorteo de Baloto y Revancha del mes: resultados del sorteo 2742, miércoles 2 de diciembre",
+            "Revancha: último sorteo del miércoles 2 de diciembre de 2026"
+          ]
+        },
+        {
+          "rank": 4,
+          "term": "croacia sub-17 - argentina sub-17",
+          "approx_traffic": "200+",
+          "traffic_value": 200,
+          "category_key": "sports_event",
+          "category_label": "Deporte / evento",
+          "score": 35,
+          "is_opportunity": false,
+          "geo_breakdown": {},
+          "news_titles": [
+            "¡EN VIVO! Argentina se mide ante Croacia por un lugar en los cuartos del Mundial Sub 17",
+            "Croacia - Argentina, en directo: Mundial Sub-17, hoy en vivo",
+            "México goleado y eliminado por Argentina en Mundial sub 17"
+          ]
+        },
+        {
+          "rank": 5,
+          "term": "google",
+          "approx_traffic": "2000+",
+          "traffic_value": 2000,
+          "category_key": "other",
+          "category_label": "Otros",
+          "score": 30,
+          "is_opportunity": false,
+          "geo_breakdown": {},
+          "news_titles": [
+            "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems",
+            "The Post-AI Encryption Era May Have Already Arrived",
+            "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning"
+          ]
+        },
+        {
+          "rank": 6,
+          "term": "test",
+          "approx_traffic": "200+",
+          "traffic_value": 200,
+          "category_key": "other",
+          "category_label": "Otros",
+          "score": 30,
+          "is_opportunity": false,
+          "geo_breakdown": {},
+          "news_titles": [
+            "Here’s what we know about China’s recent test of a space weapon",
+            "China's space weapons test puzzles analysts",
+            "EXCLUSIVE: China tested new space weapon in orbit in October, sources say"
+          ]
+        },
+        {
+          "rank": 7,
+          "term": "policia",
+          "approx_traffic": "100+",
+          "traffic_value": 100,
+          "category_key": "beauty",
+          "category_label": "Belleza y cuidado personal",
+          "score": 88,
+          "is_opportunity": true,
+          "geo_breakdown": {},
+          "news_titles": [
+            "La Policía usa Clearview AI, herramienta multada por violar normas de protección de datos",
+            "Clearview AI: una preocupación global por su posible vigilancia masiva",
+            "Policía colombiana adopta Clearview AI: crece debate sobre reconocimiento facial y vigilancia sin regulación clara"
+          ]
+        },
+        {
+          "rank": 8,
+          "term": "downdetector",
+          "approx_traffic": "200+",
+          "traffic_value": 200,
+          "category_key": "other",
+          "category_label": "Otros",
+          "score": 30,
+          "is_opportunity": false,
+          "geo_breakdown": {},
+          "news_titles": [
+            "Is Keeper Down? Users Report Issues, According to Downdetector Alert : 서비스 장애 : JKN",
+            "Banking Trouble Returns: Wells Fargo Customers Report New Disruptions",
+            "Customers 'locked out' of Wells Fargo accounts as 'money transfers frozen in major tech glitch'"
+          ]
+        },
+        {
+          "rank": 9,
+          "term": "policia nacional",
+          "approx_traffic": "200+",
+          "traffic_value": 200,
+          "category_key": "other",
+          "category_label": "Otros",
+          "score": 30,
+          "is_opportunity": false,
+          "geo_breakdown": {},
+          "news_titles": [
+            "Por atentado en peaje de Chachagüí, Abelardo De La Espriella ordena la salida de oficiales “por falta de previsión”",
+            "Las disidencias de las Farc habrían atentado contra un peaje en la vía Panamericana, en Nariño: ‘¿Cuántos llamados más tenemos que hacer?’",
+            "Peaje de la vía Palmira-Cali fue atacado con explosivos en la madrugada"
+          ]
+        },
+        {
+          "rank": 10,
+          "term": "maría fernanda carrascal",
+          "approx_traffic": "1000+",
+          "traffic_value": 1000,
+          "category_key": "other",
+          "category_label": "Otros",
+          "score": 30,
+          "is_opportunity": false,
+          "geo_breakdown": {},
+          "news_titles": [
+            "Tensión durante el debate de control político al ICBF: padres fueron retirados y Mafe Carrascal se quedó sin uso de la palabra",
+            "Denuncian presuntas irregularidades en contratos del ICBF y fallas en la atención de niños y niñas",
+            "Madres denuncian presuntas irregularidades del ICBF y exigen garantías para sus hijos"
+          ]
+        }
+      ],
+      "opportunities": [
+        {
+          "term": "policia",
+          "category_key": "beauty",
+          "category_label": "Belleza y cuidado personal",
+          "score": 88,
+          "approx_traffic": "100+",
+          "rationale": "Categoría 'Belleza y cuidado personal' con buena traducción a producto físico y demanda visible (tráfico ~100+).",
+          "product_ideas": [
+            "Rizadores / alisadores de cabello",
+            "Sets de skincare y serums",
+            "Organizadores de maquillaje",
+            "Dispositivos de limpieza facial",
+            "Kits de manicura"
+          ],
+          "related_queries": [],
+          "geo_breakdown": {}
+        }
+      ]
+    }
+  ]
+}
