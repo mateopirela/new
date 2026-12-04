@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-04",
+  "regions": [
+    {
+      "code": "CO",
+      "name": "Colombia",
+      "insight": null,
+      "trends": [
+        {
+          "rank": 1,
+          "term": "bayern munich",
+          "approx_traffic": "500+",
+          "traffic_value": 500,
+          "category_key": "sports_event",
+          "category_label": "Deporte / evento",
+          "score": 40,
+          "is_opportunity": false,
+          "geo_breakdown": {},
+          "news_titles": [
+            "Preview: Bayern vs. Paderborn, Bundesliga Matchday 12",
+            "Bayern Munich vs SC Paderborn 07 - Prediction, where to watch, kick-off time and line-ups 04-12-2026",
+            "Dayot Upamecano and Jonas Urbig remain out for Bayern Munich's Bundesliga clash against Paderborn"
+          ]
+        },
+        {
+          "rank": 2,
+          "term": "sheffield united - west ham",
+          "approx_traffic": "200+",
+          "traffic_value": 200,
+          "category_key": "gaming",
+          "category_label": "Gaming",
+          "score": 77,
+          "is_opportunity": true,
+          "geo_breakdown": {},
+          "news_titles": [
+            "Sheffield United vs West Ham LIVE! Championship match updates, score, stream and free highlights",
+            "Blades in for toughest test of season - Wilder",
+            "talkSPORT tips – Best football bets and expert advice for Friday 4 December"
+          ]
+        },
+        {
+          "rank": 3,
+          "term": "alaves",
+          "approx_traffic": "200+",
+          "traffic_value": 200,
+          "category_key": "sports_event",
+          "category_label": "Deporte / evento",
+          "score": 40,
+          "is_opportunity": false,
+          "geo_breakdown": {},
+          "news_titles": [
+            "Preview: Alaves vs Espanyol - prediction, team news, lineups",
+            "Sánchez Flores calls Espanyol's Eder Sarabia a \"very scientific\" coach before Alavés clash",
+            "Deportivo Alavés vs Espanyol: Kickoff Time, TV Channels, and Lineups for Matchday 15 of LaLiga 2026-2027"
+          ]
+        },
+        {
+          "rank": 4,
+          "term": "ruth empoderada vídeo",
+          "approx_traffic": "100+",
+          "traffic_value": 100,
+          "category_key": "other",
+          "category_label": "Otros",
+          "score": 30,
+          "is_opportunity": false,
+          "geo_breakdown": {},
+          "news_titles": [
+            "Filtran un vídeo sexual de Ruth Empoderada: \"192 personas ya denunciadas por compartirlo... Voy a ganar mucho dinero\"",
+            "Filtran un vídeo sexual de la 'tiktoker' Ruth Empoderada: \"192 personas ya han sido denunciadas\"",
+            "Ruth Empoderada denuncia a 192 personas por difundir un vídeo íntimo"
+          ]
+        },
+        {
+          "rank": 5,
+          "term": "osint",
+          "approx_traffic": "100+",
+          "traffic_value": 100,
+          "category_key": "other",
+          "category_label": "Otros",
+          "score": 30,
+          "is_opportunity": false,
+          "geo_breakdown": {},
+          "news_titles": [
+            "AI Detective Digs Deeper for 25% of Human Cost",
+            "AI enables mass surveillance and profiling of the public, study warns",
+            "Tech Dominance Fuels Fears of AI-Powered Mass Surveillance, Erosion of Privacy"
+          ]
+        },
+        {
+          "rank": 6,
+          "term": "toulouse vs psg",
+          "approx_traffic": "200+",
+          "traffic_value": 200,
+          "category_key": "sports_event",
+          "category_label": "Deporte / evento",
+          "score": 40,
+          "is_opportunity": false,
+          "geo_breakdown": {},
+          "news_titles": [
+            "Licensable picture: Ligue 1 - Toulouse v Paris St Germain",
+            "Nuno Mendes back in PSG squad for Toulouse after injury",
+            "Luis Enrique Has a Double Date With PSG History"
+          ]
+        },
+        {
+          "rank": 7,
+          "term": "roma",
+          "approx_traffic": "200+",
+          "traffic_value": 200,
+          "category_key": "other",
+          "category_label": "Otros",
+          "score": 30,
+          "is_opportunity": false,
+          "geo_breakdown": {},
+          "news_titles": [
+            "Bologna-Roma 0-0: Castro sbaglia a porta vuota! Wesley, problema muscolare",
+            "Problema all'adduttore per Wesley: il brasiliano lascia il campo dopo 13 minuti",
+            "Wesley infortunio, salta il derby? Chiede il cambio dopo 14 minuti di Bologna-Roma: cosa è successo"
+          ]
+        },
+        {
+          "rank": 8,
+          "term": "posiciones de al-nassr contra al qadisiya",
+          "approx_traffic": "10000+",
+          "traffic_value": 10000,
+          "category_key": "sports_event",
+          "category_label": "Deporte / evento",
+          "score": 40,
+          "is_opportunity": false,
+          "geo_breakdown": {},
+          "news_titles": [
+            "Al Nassr vs Al Qadsiah: Saudi Pro League stats & head-to-head",
+            "Video: Another step towards 1,000 as Ronaldo ends Eastern Province curse and celebrates with the Saudi ardah",
+            "Cristiano Ronaldo delivers as Al-Nassr beat Saudi Pro League title rivals"
+          ]
+        },
+        {
+          "rank": 9,
+          "term": "roma fc",
+          "approx_traffic": "500+",
+          "traffic_value": 500,
+          "category_key": "other",
+          "category_label": "Otros",
+          "score": 30,
+          "is_opportunity": false,
+          "geo_breakdown": {},
+          "news_titles": [
+            "Junior va por nuevo goleador, con pasado en Boca Juniors y Barcelona: pedido exclusivo de Jorge Bava",
+            "El atacante con pasado en la Roma que Jorge Bava quiere para Junior",
+            "Junior de Barranquilla buscaría fichar estos extranjeros, incluido delantero que estuvo en el Barcelona"
+          ]
+        },
+        {
+          "rank": 10,
+          "term": "noah codjo-evora",
+          "approx_traffic": "200+",
+          "traffic_value": 200,
+          "category_key": "other",
+          "category_label": "Otros",
+          "score": 30,
+          "is_opportunity": false,
+          "geo_breakdown": {},
+          "news_titles": [
+            "‘There’s no pressure on him’ — Vincent Kompany tempers expectations for Bayern Munich’s Noah Codjo-Evora",
+            "Noah Codjo-Evora: Who is the Bayern Munich striker replacing Harry Kane?",
+            "Bayern Promotes Noah Codjo-Evora to First Team Amid Injury Crisis"
+          ]
+        }
+      ],
+      "opportunities": [
+        {
+          "term": "sheffield united - west ham",
+          "category_key": "gaming",
+          "category_label": "Gaming",
+          "score": 77,
+          "approx_traffic": "200+",
+          "rationale": "Categoría 'Gaming' con buena traducción a producto físico y demanda visible (tráfico ~200+).",
+          "product_ideas": [
+            "Periféricos gamer (mouse/teclado)",
+            "Sillas y soportes para setup",
+            "Luces RGB",
+            "Controles y accesorios de consola",
+            "Merchandising de juegos populares"
+          ],
+          "related_queries": [],
+          "geo_breakdown": {}
+        }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "regions": [
     {
       "code": "CO",
@@ -8,135 +8,151 @@
       "trends": [
         {
           "rank": 1,
-          "term": "antecedentes judiciales",
-          "approx_traffic": "200+",
-          "traffic_value": 200,
-          "category_key": "news",
-          "category_label": "Noticias / actualidad",
-          "score": 10,
+          "term": "bayern munich",
+          "approx_traffic": "500+",
+          "traffic_value": 500,
+          "category_key": "sports_event",
+          "category_label": "Deporte / evento",
+          "score": 40,
           "is_opportunity": false,
           "geo_breakdown": {},
           "news_titles": [
-            "Gobierno nacional expulsa a 64 ciudadanos venezolanos que acumulaban más de 800 medidas correctivas",
-            "Presidente Abelardo De La Espriella anunció expulsión de 64 extranjeros que estaban en Soacha, Cundinamarca: 'No cedemos ni un centímetro de Colombia'",
-            "153 expulsiones y 40 capturas en operativos migratorios en Santander"
+            "Preview: Bayern vs. Paderborn, Bundesliga Matchday 12",
+            "Bayern Munich vs SC Paderborn 07 - Prediction, where to watch, kick-off time and line-ups 04-12-2026",
+            "Dayot Upamecano and Jonas Urbig remain out for Bayern Munich's Bundesliga clash against Paderborn"
           ]
         },
         {
           "rank": 2,
-          "term": "transporte público",
-          "approx_traffic": "2000+",
-          "traffic_value": 2000,
-          "category_key": "other",
-          "category_label": "Otros",
-          "score": 35,
-          "is_opportunity": false,
+          "term": "sheffield united - west ham",
+          "approx_traffic": "200+",
+          "traffic_value": 200,
+          "category_key": "gaming",
+          "category_label": "Gaming",
+          "score": 77,
+          "is_opportunity": true,
           "geo_breakdown": {},
           "news_titles": [
-            "Se bajaron del bus: transporte público de Medellín perdió 9 millones de pasajeros al mes | El Colombiano",
-            "¿Y la gente dónde se está montando? Los buses del Valle de Aburrá registran nueve millones de viajes menos al mes",
-            "Nueve millones de pasajeros se han dejado de movilizar en bus en el Valle de Aburrá"
+            "Sheffield United vs West Ham LIVE! Championship match updates, score, stream and free highlights",
+            "Blades in for toughest test of season - Wilder",
+            "talkSPORT tips – Best football bets and expert advice for Friday 4 December"
           ]
         },
         {
           "rank": 3,
-          "term": "resultados baloto y revancha",
-          "approx_traffic": "100+",
-          "traffic_value": 100,
-          "category_key": "other",
-          "category_label": "Otros",
-          "score": 30,
-          "is_opportunity": false,
-          "geo_breakdown": {},
-          "news_titles": [
-            "Baloto y Baloto Revancha: conozca aquí los resultados del último sorteo del miércoles 2 de diciembre de 2026",
-            "Primer sorteo de Baloto y Revancha del mes: resultados del sorteo 2742, miércoles 2 de diciembre",
-            "Revancha: último sorteo del miércoles 2 de diciembre de 2026"
-          ]
-        },
-        {
-          "rank": 4,
-          "term": "croacia sub-17 - argentina sub-17",
+          "term": "alaves",
           "approx_traffic": "200+",
           "traffic_value": 200,
           "category_key": "sports_event",
           "category_label": "Deporte / evento",
-          "score": 35,
+          "score": 40,
           "is_opportunity": false,
           "geo_breakdown": {},
           "news_titles": [
-            "¡EN VIVO! Argentina se mide ante Croacia por un lugar en los cuartos del Mundial Sub 17",
-            "Croacia - Argentina, en directo: Mundial Sub-17, hoy en vivo",
-            "México goleado y eliminado por Argentina en Mundial sub 17"
+            "Preview: Alaves vs Espanyol - prediction, team news, lineups",
+            "Sánchez Flores calls Espanyol's Eder Sarabia a \"very scientific\" coach before Alavés clash",
+            "Deportivo Alavés vs Espanyol: Kickoff Time, TV Channels, and Lineups for Matchday 15 of LaLiga 2026-2027"
+          ]
+        },
+        {
+          "rank": 4,
+          "term": "ruth empoderada vídeo",
+          "approx_traffic": "100+",
+          "traffic_value": 100,
+          "category_key": "other",
+          "category_label": "Otros",
+          "score": 30,
+          "is_opportunity": false,
+          "geo_breakdown": {},
+          "news_titles": [
+            "Filtran un vídeo sexual de Ruth Empoderada: \"192 personas ya denunciadas por compartirlo... Voy a ganar mucho dinero\"",
+            "Filtran un vídeo sexual de la 'tiktoker' Ruth Empoderada: \"192 personas ya han sido denunciadas\"",
+            "Ruth Empoderada denuncia a 192 personas por difundir un vídeo íntimo"
           ]
         },
         {
           "rank": 5,
-          "term": "google",
-          "approx_traffic": "2000+",
-          "traffic_value": 2000,
+          "term": "osint",
+          "approx_traffic": "100+",
+          "traffic_value": 100,
           "category_key": "other",
           "category_label": "Otros",
           "score": 30,
           "is_opportunity": false,
           "geo_breakdown": {},
           "news_titles": [
-            "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems",
-            "The Post-AI Encryption Era May Have Already Arrived",
-            "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning"
+            "AI Detective Digs Deeper for 25% of Human Cost",
+            "AI enables mass surveillance and profiling of the public, study warns",
+            "Tech Dominance Fuels Fears of AI-Powered Mass Surveillance, Erosion of Privacy"
           ]
         },
         {
           "rank": 6,
-          "term": "test",
+          "term": "toulouse vs psg",
           "approx_traffic": "200+",
           "traffic_value": 200,
-          "category_key": "other",
-          "category_label": "Otros",
-          "score": 30,
+          "category_key": "sports_event",
+          "category_label": "Deporte / evento",
+          "score": 40,
           "is_opportunity": false,
           "geo_breakdown": {},
           "news_titles": [
-            "Here’s what we know about China’s recent test of a space weapon",
-            "China's space weapons test puzzles analysts",
-            "EXCLUSIVE: China tested new space weapon in orbit in October, sources say"
+            "Licensable picture: Ligue 1 - Toulouse v Paris St Germain",
+            "Nuno Mendes back in PSG squad for Toulouse after injury",
+            "Luis Enrique Has a Double Date With PSG History"
           ]
         },
         {
           "rank": 7,
-          "term": "policia",
-          "approx_traffic": "100+",
-          "traffic_value": 100,
-          "category_key": "beauty",
-          "category_label": "Belleza y cuidado personal",
-          "score": 88,
-          "is_opportunity": true,
+          "term": "roma",
+          "approx_traffic": "200+",
+          "traffic_value": 200,
+          "category_key": "other",
+          "category_label": "Otros",
+          "score": 30,
+          "is_opportunity": false,
           "geo_breakdown": {},
           "news_titles": [
-            "La Policía usa Clearview AI, herramienta multada por violar normas de protección de datos",
-            "Clearview AI: una preocupación global por su posible vigilancia masiva",
-            "Policía colombiana adopta Clearview AI: crece debate sobre reconocimiento facial y vigilancia sin regulación clara"
+            "Bologna-Roma 0-0: Castro sbaglia a porta vuota! Wesley, problema muscolare",
+            "Problema all'adduttore per Wesley: il brasiliano lascia il campo dopo 13 minuti",
+            "Wesley infortunio, salta il derby? Chiede il cambio dopo 14 minuti di Bologna-Roma: cosa è successo"
           ]
         },
         {
           "rank": 8,
-          "term": "downdetector",
-          "approx_traffic": "200+",
-          "traffic_value": 200,
-          "category_key": "other",
-          "category_label": "Otros",
-          "score": 30,
+          "term": "posiciones de al-nassr contra al qadisiya",
+          "approx_traffic": "10000+",
+          "traffic_value": 10000,
+          "category_key": "sports_event",
+          "category_label": "Deporte / evento",
+          "score": 40,
           "is_opportunity": false,
           "geo_breakdown": {},
           "news_titles": [
-            "Is Keeper Down? Users Report Issues, According to Downdetector Alert : 서비스 장애 : JKN",
-            "Banking Trouble Returns: Wells Fargo Customers Report New Disruptions",
-            "Customers 'locked out' of Wells Fargo accounts as 'money transfers frozen in major tech glitch'"
+            "Al Nassr vs Al Qadsiah: Saudi Pro League stats & head-to-head",
+            "Video: Another step towards 1,000 as Ronaldo ends Eastern Province curse and celebrates with the Saudi ardah",
+            "Cristiano Ronaldo delivers as Al-Nassr beat Saudi Pro League title rivals"
           ]
         },
         {
           "rank": 9,
-          "term": "policia nacional",
+          "term": "roma fc",
+          "approx_traffic": "500+",
+          "traffic_value": 500,
+          "category_key": "other",
+          "category_label": "Otros",
+          "score": 30,
+          "is_opportunity": false,
+          "geo_breakdown": {},
+          "news_titles": [
+            "Junior va por nuevo goleador, con pasado en Boca Juniors y Barcelona: pedido exclusivo de Jorge Bava",
+            "El atacante con pasado en la Roma que Jorge Bava quiere para Junior",
+            "Junior de Barranquilla buscaría fichar estos extranjeros, incluido delantero que estuvo en el Barcelona"
+          ]
+        },
+        {
+          "rank": 10,
+          "term": "noah codjo-evora",
           "approx_traffic": "200+",
           "traffic_value": 200,
           "category_key": "other",
@@ -145,42 +161,26 @@
           "is_opportunity": false,
           "geo_breakdown": {},
           "news_titles": [
-            "Por atentado en peaje de Chachagüí, Abelardo De La Espriella ordena la salida de oficiales “por falta de previsión”",
-            "Las disidencias de las Farc habrían atentado contra un peaje en la vía Panamericana, en Nariño: ‘¿Cuántos llamados más tenemos que hacer?’",
-            "Peaje de la vía Palmira-Cali fue atacado con explosivos en la madrugada"
-          ]
-        },
-        {
-          "rank": 10,
-          "term": "maría fernanda carrascal",
-          "approx_traffic": "1000+",
-          "traffic_value": 1000,
-          "category_key": "other",
-          "category_label": "Otros",
-          "score": 30,
-          "is_opportunity": false,
-          "geo_breakdown": {},
-          "news_titles": [
-            "Tensión durante el debate de control político al ICBF: padres fueron retirados y Mafe Carrascal se quedó sin uso de la palabra",
-            "Denuncian presuntas irregularidades en contratos del ICBF y fallas en la atención de niños y niñas",
-            "Madres denuncian presuntas irregularidades del ICBF y exigen garantías para sus hijos"
+            "‘There’s no pressure on him’ — Vincent Kompany tempers expectations for Bayern Munich’s Noah Codjo-Evora",
+            "Noah Codjo-Evora: Who is the Bayern Munich striker replacing Harry Kane?",
+            "Bayern Promotes Noah Codjo-Evora to First Team Amid Injury Crisis"
           ]
         }
       ],
       "opportunities": [
         {
-          "term": "policia",
-          "category_key": "beauty",
-          "category_label": "Belleza y cuidado personal",
-          "score": 88,
-          "approx_traffic": "100+",
-          "rationale": "Categoría 'Belleza y cuidado personal' con buena traducción a producto físico y demanda visible (tráfico ~100+).",
+          "term": "sheffield united - west ham",
+          "category_key": "gaming",
+          "category_label": "Gaming",
+          "score": 77,
+          "approx_traffic": "200+",
+          "rationale": "Categoría 'Gaming' con buena traducción a producto físico y demanda visible (tráfico ~200+).",
           "product_ideas": [
-            "Rizadores / alisadores de cabello",
-            "Sets de skincare y serums",
-            "Organizadores de maquillaje",
-            "Dispositivos de limpieza facial",
-            "Kits de manicura"
+            "Periféricos gamer (mouse/teclado)",
+            "Sillas y soportes para setup",
+            "Luces RGB",
+            "Controles y accesorios de consola",
+            "Merchandising de juegos populares"
           ],
           "related_queries": [],
           "geo_breakdown": {}
